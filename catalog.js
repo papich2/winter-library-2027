@@ -1,5 +1,5 @@
 window.WL_CONFIG = {
-  brand: "read2027.live",
+  brand: "library2027.xyz",
   title: "The 2027 Midnight Library",
   handle: "crlaze",
   displayName: "Crláze",
