@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="390" viewBox="0 0 260 390">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#153230"/>
+      <stop offset="100%" stop-color="#0B0C10"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="30%" r="55%">
+      <stop offset="0%" stop-color="#6EE7B7" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#6EE7B7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="spine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#000" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="260" height="390" fill="url(#bg)"/>
+  <rect width="260" height="390" fill="url(#glow)"/>
+  <rect width="20" height="390" fill="url(#spine)"/>
+  <line x1="20" y1="0" x2="20" y2="390" stroke="rgba(255,255,255,0.14)" stroke-width="1"/>
+  <rect x="26" y="14" width="220" height="362" rx="4" fill="none" stroke="#6EE7B7" stroke-opacity="0.45" stroke-width="1.2"/>
+  <rect x="31" y="19" width="210" height="352" rx="2" fill="none" stroke="#6EE7B7" stroke-opacity="0.20" stroke-width="0.8"/>
+
+  <text x="136" y="45" text-anchor="middle" fill="#6EE7B7" font-family="ui-monospace,Consolas,monospace" font-size="11.5" font-weight="700" letter-spacing="2.2">MIT</text>
+  <line x1="74" y1="54" x2="198" y2="54" stroke="#6EE7B7" stroke-opacity="0.35" stroke-width="1"/>
+
+  
+      <g transform="translate(130, 118)">
+        <circle r="48" fill="#6EE7B7" fill-opacity="0.07" stroke="#6EE7B7" stroke-opacity="0.35" stroke-width="1"/>
+        <path d="M-32,16 L32,16 M-26,16 L-26,-2 M-14,16 L-14,-2 M0,16 L0,-2 M14,16 L14,-2 M26,16 L26,-2" stroke="#6EE7B7" stroke-width="1.6"/>
+        <path d="M-30,-2 L30,-2 L24,-10 L-24,-10 Z" fill="rgba(0,0,0,0.35)" stroke="#6EE7B7" stroke-width="1.5"/>
+        <path d="M-20,-10 C-20,-30 20,-30 20,-10" fill="none" stroke="#6EE7B7" stroke-width="2"/>
+        <circle cx="0" cy="-28" r="2.5" fill="#6EE7B7"/>
+        <line x1="-36" y1="22" x2="36" y2="22" stroke="#6EE7B7" stroke-width="2" opacity="0.7"/>
+      </g>
+
+  <line x1="56" y1="184" x2="216" y2="184" stroke="#6EE7B7" stroke-opacity="0.35" stroke-width="1"/>
+  <text x="136" y="224" text-anchor="middle" fill="#FAF4E8" font-family="Georgia,'Times New Roman',serif" font-size="20" font-weight="700">
+    <tspan x="136" dy="0">MIT: The Missing</tspan><tspan x="136" dy="25">Semester of Your</tspan><tspan x="136" dy="25">CS Education</tspan>
+  </text>
+
+  <line x1="76" y1="326" x2="196" y2="326" stroke="#6EE7B7" stroke-opacity="0.35" stroke-width="1"/>
+  <text x="136" y="346" text-anchor="middle" fill="#6EE7B7" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="700" letter-spacing="1.8">MIT-MISS · 2027</text>
+  <text x="136" y="362" text-anchor="middle" fill="rgba(245,239,228,0.62)" font-family="sans-serif" font-size="9.5" letter-spacing="1">OPEN EDITION</text>
+</svg>

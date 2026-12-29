@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="390" viewBox="0 0 260 390">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2E1C44"/>
+      <stop offset="100%" stop-color="#0B0C10"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="30%" r="55%">
+      <stop offset="0%" stop-color="#E9C87B" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#E9C87B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="spine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#000" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="260" height="390" fill="url(#bg)"/>
+  <rect width="260" height="390" fill="url(#glow)"/>
+  <rect width="20" height="390" fill="url(#spine)"/>
+  <line x1="20" y1="0" x2="20" y2="390" stroke="rgba(255,255,255,0.14)" stroke-width="1"/>
+  <rect x="26" y="14" width="220" height="362" rx="4" fill="none" stroke="#E9C87B" stroke-opacity="0.45" stroke-width="1.2"/>
+  <rect x="31" y="19" width="210" height="352" rx="2" fill="none" stroke="#E9C87B" stroke-opacity="0.20" stroke-width="0.8"/>
+
+  <text x="136" y="45" text-anchor="middle" fill="#E9C87B" font-family="ui-monospace,Consolas,monospace" font-size="11.5" font-weight="700" letter-spacing="2.2">NYU STERN</text>
+  <line x1="74" y1="54" x2="198" y2="54" stroke="#E9C87B" stroke-opacity="0.35" stroke-width="1"/>
+
+  
+      <g transform="translate(130, 118)">
+        <circle r="48" fill="#E9C87B" fill-opacity="0.08" stroke="#E9C87B" stroke-opacity="0.35" stroke-width="1"/>
+        <path d="M-24,26 L-24,-6 C-24,-24 0,-34 0,-34 C0,-34 24,-24 24,-6 L24,26 Z" fill="rgba(0,0,0,0.34)" stroke="#E9C87B" stroke-width="1.8"/>
+        <path d="M-14,12 C-8,7 -2,8 0,11 C2,8 8,7 14,12 L14,-4 C8,-8 2,-7 0,-3 C-2,-7 -8,-8 -14,-4 Z" fill="none" stroke="#E9C87B" stroke-width="1.5"/>
+        <line x1="0" y1="-3" x2="0" y2="11" stroke="#E9C87B" stroke-width="1.4"/>
+      </g>
+
+  <line x1="56" y1="184" x2="216" y2="184" stroke="#E9C87B" stroke-opacity="0.35" stroke-width="1"/>
+  <text x="136" y="224" text-anchor="middle" fill="#FAF4E8" font-family="Georgia,'Times New Roman',serif" font-size="20" font-weight="700">
+    <tspan x="136" dy="0">Valuation &amp;</tspan><tspan x="136" dy="25">Corporate Finance</tspan><tspan x="136" dy="25">(Full MBA Course)</tspan>
+  </text>
+
+  <line x1="76" y1="326" x2="196" y2="326" stroke="#E9C87B" stroke-opacity="0.35" stroke-width="1"/>
+  <text x="136" y="346" text-anchor="middle" fill="#E9C87B" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="700" letter-spacing="1.8">DAMODARAN · 2027</text>
+  <text x="136" y="362" text-anchor="middle" fill="rgba(245,239,228,0.62)" font-family="sans-serif" font-size="9.5" letter-spacing="1">OPEN EDITION</text>
+</svg>

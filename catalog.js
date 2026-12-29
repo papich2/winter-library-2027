@@ -21,7 +21,7 @@ window.WL_CONFIG = {
 window.WL_CATALOG = [
   // ===== 12 HERO 3D WALNUT BOOKSHELF FLAGSHIPS =====
   {
-    id: 1,
+    id: 1, coverImg: "covers/book_1.jpg",
     shelf: true,
     spineLabel: "Harry Potter",
     callNo: "HP-01",
@@ -46,7 +46,7 @@ window.WL_CATALOG = [
     cta: "Borrow & Read on Open Library"
   },
   {
-    id: 2,
+    id: 2, coverImg: "covers/book_2.jpg",
     shelf: true,
     spineLabel: "Lord of the Rings",
     callNo: "LOTR",
@@ -71,7 +71,7 @@ window.WL_CATALOG = [
     cta: "Borrow & Read on Open Library"
   },
   {
-    id: 3,
+    id: 3, coverImg: "covers/course_3.svg",
     shelf: true,
     spineLabel: "Harvard CS50x",
     callNo: "CS50X",
@@ -96,7 +96,7 @@ window.WL_CATALOG = [
     cta: "Start Harvard CS50x Free"
   },
   {
-    id: 4,
+    id: 4, coverImg: "covers/book_4.jpg",
     shelf: true,
     spineLabel: "Dune",
     callNo: "DUNE",
@@ -121,7 +121,7 @@ window.WL_CATALOG = [
     cta: "Borrow & Read on Open Library"
   },
   {
-    id: 5,
+    id: 5, coverImg: "covers/book_5.jpg",
     shelf: true,
     spineLabel: "Atomic Habits",
     callNo: "HABITS",
@@ -146,7 +146,7 @@ window.WL_CATALOG = [
     cta: "Open Edition on Open Library"
   },
   {
-    id: 6,
+    id: 6, coverImg: "covers/book_6.jpg",
     shelf: true,
     spineLabel: "1984",
     callNo: "1984",
@@ -171,7 +171,7 @@ window.WL_CATALOG = [
     cta: "Borrow & Read on Open Library"
   },
   {
-    id: 7,
+    id: 7, coverImg: "covers/course_7.svg",
     shelf: true,
     spineLabel: "MIT Deep Learning",
     callNo: "6.S191",
@@ -196,7 +196,7 @@ window.WL_CATALOG = [
     cta: "Open MIT 6.S191 Free"
   },
   {
-    id: 8,
+    id: 8, coverImg: "covers/book_8.jpg",
     shelf: true,
     spineLabel: "The Alchemist",
     callNo: "ALCH",
@@ -221,7 +221,7 @@ window.WL_CATALOG = [
     cta: "Borrow & Read on Open Library"
   },
   {
-    id: 9,
+    id: 9, coverImg: "covers/book_9.jpg",
     shelf: true,
     spineLabel: "The Hobbit",
     callNo: "HOBBIT",
@@ -246,7 +246,7 @@ window.WL_CATALOG = [
     cta: "Borrow & Read on Open Library"
   },
   {
-    id: 10,
+    id: 10, coverImg: "covers/course_10.svg",
     shelf: true,
     spineLabel: "Stanford CS229",
     callNo: "CS229",
@@ -271,7 +271,7 @@ window.WL_CATALOG = [
     cta: "Open Stanford CS229 Free"
   },
   {
-    id: 11,
+    id: 11, coverImg: "covers/book_11.jpg",
     shelf: true,
     spineLabel: "Meditations",
     callNo: "PG-2680",
@@ -296,7 +296,7 @@ window.WL_CATALOG = [
     cta: "Read Full Book Free"
   },
   {
-    id: 12,
+    id: 12, coverImg: "covers/book_12.jpg",
     shelf: true,
     spineLabel: "Crime & Punishment",
     callNo: "PG-2554",
@@ -323,7 +323,7 @@ window.WL_CATALOG = [
 
   // ===== ALL-TIME MOST POPULAR BOOKS EVER WRITTEN =====
   {
-    id: 13, callNo: "HP-02", institution: "BESTSELLER", category: "popular", tags: ["popular"],
+    id: 13, coverImg: "covers/book_13.jpg", callNo: "HP-02", institution: "BESTSELLER", category: "popular", tags: ["popular"],
     title: "Harry Potter and the Chamber of Secrets", author: "J.K. Rowling · 1998 (77M+ Copies Sold)",
     kind: "Harry Potter Series · Book 2", duration: "341 Pages · Open Library Lending",
     spineBg: "#1A372B", spineAccent: "#A7F3D0",
@@ -332,7 +332,7 @@ window.WL_CATALOG = [
     url: "https://openlibrary.org/works/OL82537W", cta: "Open Edition on Open Library"
   },
   {
-    id: 14, callNo: "HP-03", institution: "BESTSELLER", category: "popular", tags: ["popular"],
+    id: 14, coverImg: "covers/book_14.jpg", callNo: "HP-03", institution: "BESTSELLER", category: "popular", tags: ["popular"],
     title: "Harry Potter and the Prisoner of Azkaban", author: "J.K. Rowling · 1999 (Fan-Favorite Book 3)",
     kind: "Harry Potter Series · Book 3", duration: "435 Pages · Free Open Library Lending",
     spineBg: "#1D243C", spineAccent: "#93C5FD",
@@ -341,7 +341,7 @@ window.WL_CATALOG = [
     url: "https://openlibrary.org/works/OL82536W", cta: "Borrow & Read on Open Library"
   },
   {
-    id: 15, callNo: "HP-04", institution: "BESTSELLER", category: "popular", tags: ["popular"],
+    id: 15, coverImg: "covers/book_15.jpg", callNo: "HP-04", institution: "BESTSELLER", category: "popular", tags: ["popular"],
     title: "Harry Potter and the Goblet of Fire", author: "J.K. Rowling · 2000 (Triwizard Tournament)",
     kind: "Harry Potter Series · Book 4", duration: "636 Pages · Open Library Lending",
     spineBg: "#5B1C1C", spineAccent: "#F6C86E",
@@ -350,7 +350,7 @@ window.WL_CATALOG = [
     url: "https://openlibrary.org/search?q=Harry+Potter+Goblet+of+Fire+Rowling&mode=ebooks", cta: "Borrow & Read on Open Library"
   },
   {
-    id: 16, callNo: "HP-07", institution: "BESTSELLER", category: "popular", tags: ["popular"],
+    id: 16, coverImg: "covers/book_16.jpg", callNo: "HP-07", institution: "BESTSELLER", category: "popular", tags: ["popular"],
     title: "Harry Potter and the Deathly Hallows", author: "J.K. Rowling · 2007 (Epic Series Finale)",
     kind: "Harry Potter Series · Book 7", duration: "759 Pages · Open Library Lending",
     spineBg: "#191B24", spineAccent: "#E8C170",
@@ -359,7 +359,7 @@ window.WL_CATALOG = [
     url: "https://openlibrary.org/search?q=Harry+Potter+Deathly+Hallows+Rowling&mode=ebooks", cta: "Borrow & Read on Open Library"
   },
   {
-    id: 17, callNo: "PG-64317", institution: "BESTSELLER", category: "popular", tags: ["popular", "classics"],
+    id: 17, coverImg: "covers/book_17.jpg", callNo: "PG-64317", institution: "BESTSELLER", category: "popular", tags: ["popular", "classics"],
     title: "The Great Gatsby", author: "F. Scott Fitzgerald · 1925 (30M+ Copies Sold)",
     kind: "Full Public Domain Classic", duration: "180 Pages · Instant Free Full Text",
     spineBg: "#162A3E", spineAccent: "#F4D18C",
@@ -368,7 +368,7 @@ window.WL_CATALOG = [
     url: "https://www.gutenberg.org/ebooks/64317", cta: "Read Full Novel Free"
   },
   {
-    id: 18, callNo: "PRINCE", institution: "BESTSELLER", category: "popular", tags: ["popular", "classics", "philosophy"],
+    id: 18, coverImg: "covers/book_18.jpg", callNo: "PRINCE", institution: "BESTSELLER", category: "popular", tags: ["popular", "classics", "philosophy"],
     title: "The Little Prince", author: "Antoine de Saint-Exupéry · 1943 (200M+ Copies)",
     kind: "World's Most Translated Classic", duration: "96 Pages · 1-Hour Read",
     spineBg: "#192D47", spineAccent: "#F8DE91",
@@ -377,7 +377,7 @@ window.WL_CATALOG = [
     url: "https://openlibrary.org/search?q=The+Little+Prince+Saint-Exupery&mode=ebooks", cta: "Borrow & Read on Open Library"
   },
   {
-    id: 19, callNo: "MONEY", institution: "BESTSELLER", category: "popular", tags: ["popular", "wealth"],
+    id: 19, coverImg: "covers/book_19.jpg", callNo: "MONEY", institution: "BESTSELLER", category: "popular", tags: ["popular", "wealth"],
     title: "The Psychology of Money", author: "Morgan Housel · 2020 (6M+ Copies Sold)",
     kind: "Modern Wealth Classic", duration: "256 Pages · 19 Timeless Stories",
     spineBg: "#183024", spineAccent: "#86EFAC",
@@ -386,7 +386,7 @@ window.WL_CATALOG = [
     url: "https://openlibrary.org/search?q=The+Psychology+of+Money+Morgan+Housel&mode=ebooks", cta: "Open Edition on Open Library"
   },
   {
-    id: 20, callNo: "SAPIENS", institution: "BESTSELLER", category: "popular", tags: ["popular", "philosophy"],
+    id: 20, coverImg: "covers/book_20.jpg", callNo: "SAPIENS", institution: "BESTSELLER", category: "popular", tags: ["popular", "philosophy"],
     title: "Sapiens: A Brief History of Humankind", author: "Yuval Noah Harari · 2014 (25M+ Copies Sold)",
     kind: "Global History Bestseller", duration: "464 Pages · Open Library Lending",
     spineBg: "#4F2418", spineAccent: "#F5D08A",
@@ -395,7 +395,7 @@ window.WL_CATALOG = [
     url: "https://openlibrary.org/search?q=Sapiens+Yuval+Noah+Harari&mode=ebooks", cta: "Borrow & Read on Open Library"
   },
   {
-    id: 21, callNo: "THINK", institution: "BESTSELLER", category: "popular", tags: ["popular", "philosophy", "wealth"],
+    id: 21, coverImg: "covers/book_21.jpg", callNo: "THINK", institution: "BESTSELLER", category: "popular", tags: ["popular", "philosophy", "wealth"],
     title: "Thinking, Fast and Slow", author: "Daniel Kahneman (Nobel Laureate) · 2011",
     kind: "Behavioral Psychology Classic", duration: "499 Pages · Free Open Library Lending",
     spineBg: "#25293A", spineAccent: "#F3CE82",
@@ -404,7 +404,7 @@ window.WL_CATALOG = [
     url: "https://openlibrary.org/works/OL15992072W", cta: "Borrow & Read on Open Library"
   },
   {
-    id: 22, callNo: "48LAWS", institution: "BESTSELLER", category: "popular", tags: ["popular", "wealth", "philosophy"],
+    id: 22, coverImg: "covers/book_22.jpg", callNo: "48LAWS", institution: "BESTSELLER", category: "popular", tags: ["popular", "wealth", "philosophy"],
     title: "The 48 Laws of Power", author: "Robert Greene · 1998 (10M+ Copies Sold)",
     kind: "Strategy & History Bestseller", duration: "452 Pages · Open Library Edition",
     spineBg: "#5B1318", spineAccent: "#F5CC7A",
@@ -413,7 +413,7 @@ window.WL_CATALOG = [
     url: "https://openlibrary.org/works/OL1968368W", cta: "Open Edition on Open Library"
   },
   {
-    id: 23, callNo: "GOT-01", institution: "BESTSELLER", category: "popular", tags: ["popular"],
+    id: 23, coverImg: "covers/book_23.jpg", callNo: "GOT-01", institution: "BESTSELLER", category: "popular", tags: ["popular"],
     title: "A Game of Thrones (A Song of Ice & Fire #1)", author: "George R.R. Martin · 1996 (90M+ Series)",
     kind: "Epic Fantasy Phenomenon", duration: "694 Pages · Open Library Lending",
     spineBg: "#1F262E", spineAccent: "#CBD5E1",
@@ -422,7 +422,7 @@ window.WL_CATALOG = [
     url: "https://openlibrary.org/search?q=A+Game+of+Thrones+George+Martin&mode=ebooks", cta: "Borrow & Read on Open Library"
   },
   {
-    id: 24, callNo: "HUNGER", institution: "BESTSELLER", category: "popular", tags: ["popular"],
+    id: 24, coverImg: "covers/book_24.jpg", callNo: "HUNGER", institution: "BESTSELLER", category: "popular", tags: ["popular"],
     title: "The Hunger Games", author: "Suzanne Collins · 2008 (100M+ Series)",
     kind: "Modern Dystopian Phenomenon", duration: "374 Pages · Open Library Lending",
     spineBg: "#4A1C12", spineAccent: "#FBBF24",
@@ -431,7 +431,7 @@ window.WL_CATALOG = [
     url: "https://openlibrary.org/search?q=The+Hunger+Games+Suzanne+Collins&mode=ebooks", cta: "Borrow & Read on Open Library"
   },
   {
-    id: 25, callNo: "PERCY", institution: "BESTSELLER", category: "popular", tags: ["popular"],
+    id: 25, coverImg: "covers/book_25.jpg", callNo: "PERCY", institution: "BESTSELLER", category: "popular", tags: ["popular"],
     title: "Percy Jackson: The Lightning Thief", author: "Rick Riordan · 2005 (180M+ Series)",
     kind: "Mythology Adventure Bestseller", duration: "377 Pages · Open Library Lending",
     spineBg: "#12344D", spineAccent: "#7DD3FC",
@@ -440,7 +440,7 @@ window.WL_CATALOG = [
     url: "https://openlibrary.org/search?q=The+Lightning+Thief+Rick+Riordan&mode=ebooks", cta: "Borrow & Read on Open Library"
   },
   {
-    id: 26, callNo: "MOCKING", institution: "BESTSELLER", category: "popular", tags: ["popular", "classics"],
+    id: 26, coverImg: "covers/book_26.jpg", callNo: "MOCKING", institution: "BESTSELLER", category: "popular", tags: ["popular", "classics"],
     title: "To Kill a Mockingbird", author: "Harper Lee · 1960 (Pulitzer Prize Winner)",
     kind: "American Literary Masterpiece", duration: "324 Pages · Free Open Library Lending",
     spineBg: "#2E251B", spineAccent: "#E8C170",
@@ -449,7 +449,7 @@ window.WL_CATALOG = [
     url: "https://openlibrary.org/works/OL3140822W", cta: "Borrow & Read on Open Library"
   },
   {
-    id: 27, callNo: "CATCHER", institution: "BESTSELLER", category: "popular", tags: ["popular", "classics"],
+    id: 27, coverImg: "covers/book_27.jpg", callNo: "CATCHER", institution: "BESTSELLER", category: "popular", tags: ["popular", "classics"],
     title: "The Catcher in the Rye", author: "J.D. Salinger · 1951 (65M+ Copies Sold)",
     kind: "Iconic Coming-of-Age Novel", duration: "234 Pages · Open Library Lending",
     spineBg: "#5B1E1A", spineAccent: "#F4CE85",
@@ -458,7 +458,7 @@ window.WL_CATALOG = [
     url: "https://openlibrary.org/search?q=Catcher+in+the+Rye+Salinger&mode=ebooks", cta: "Borrow & Read on Open Library"
   },
   {
-    id: 28, callNo: "F-451", institution: "BESTSELLER", category: "popular", tags: ["popular", "classics"],
+    id: 28, coverImg: "covers/book_28.jpg", callNo: "F-451", institution: "BESTSELLER", category: "popular", tags: ["popular", "classics"],
     title: "Fahrenheit 451", author: "Ray Bradbury · 1953 (Sci-Fi Classic)",
     kind: "Iconic Dystopian Classic", duration: "249 Pages · Open Library Lending",
     spineBg: "#6B2412", spineAccent: "#FDBA74",
@@ -467,7 +467,7 @@ window.WL_CATALOG = [
     url: "https://openlibrary.org/search?q=Fahrenheit+451+Ray+Bradbury&mode=ebooks", cta: "Borrow & Read on Open Library"
   },
   {
-    id: 29, callNo: "BNW", institution: "BESTSELLER", category: "popular", tags: ["popular", "classics", "philosophy"],
+    id: 29, coverImg: "covers/book_29.jpg", callNo: "BNW", institution: "BESTSELLER", category: "popular", tags: ["popular", "classics", "philosophy"],
     title: "Brave New World", author: "Aldous Huxley · 1932 (Sci-Fi Classic)",
     kind: "Visionary Dystopian Classic", duration: "288 Pages · Open Library Lending",
     spineBg: "#1A2E38", spineAccent: "#67E8F9",
@@ -476,7 +476,7 @@ window.WL_CATALOG = [
     url: "https://openlibrary.org/search?q=Brave+New+World+Aldous+Huxley&mode=ebooks", cta: "Borrow & Read on Open Library"
   },
   {
-    id: 30, callNo: "42-HG", institution: "BESTSELLER", category: "popular", tags: ["popular"],
+    id: 30, coverImg: "covers/book_30.jpg", callNo: "42-HG", institution: "BESTSELLER", category: "popular", tags: ["popular"],
     title: "The Hitchhiker's Guide to the Galaxy", author: "Douglas Adams · 1979 (Sci-Fi Comedy Legend)",
     kind: "Cult Sci-Fi Comedy Classic", duration: "224 Pages · Open Library Lending",
     spineBg: "#1B2444", spineAccent: "#FDE047",
@@ -485,7 +485,7 @@ window.WL_CATALOG = [
     url: "https://openlibrary.org/search?q=Hitchhikers+Guide+Galaxy+Douglas+Adams&mode=ebooks", cta: "Borrow & Read on Open Library"
   },
   {
-    id: 31, callNo: "RICHDAD", institution: "BESTSELLER", category: "popular", tags: ["popular", "wealth"],
+    id: 31, coverImg: "covers/book_31.jpg", callNo: "RICHDAD", institution: "BESTSELLER", category: "popular", tags: ["popular", "wealth"],
     title: "Rich Dad Poor Dad", author: "Robert T. Kiyosaki · 1997 (40M+ Copies Sold)",
     kind: "#1 Personal Finance Bestseller", duration: "336 Pages · Open Library Lending",
     spineBg: "#311C42", spineAccent: "#F4CE85",
@@ -494,7 +494,7 @@ window.WL_CATALOG = [
     url: "https://openlibrary.org/search?q=Rich+Dad+Poor+Dad+Kiyosaki&mode=ebooks", cta: "Borrow & Read on Open Library"
   },
   {
-    id: 32, callNo: "ZERO-1", institution: "BESTSELLER", category: "popular", tags: ["popular", "wealth", "ai"],
+    id: 32, coverImg: "covers/book_32.jpg", callNo: "ZERO-1", institution: "BESTSELLER", category: "popular", tags: ["popular", "wealth", "ai"],
     title: "Zero to One: Notes on Startups", author: "Peter Thiel & Blake Masters · 2014",
     kind: "Silicon Valley Founder Canon", duration: "224 Pages · Open Library Lending",
     spineBg: "#152338", spineAccent: "#93C5FD",
@@ -503,7 +503,7 @@ window.WL_CATALOG = [
     url: "https://openlibrary.org/search?q=Zero+to+One+Peter+Thiel&mode=ebooks", cta: "Borrow & Read on Open Library"
   },
   {
-    id: 33, callNo: "SUBTLE", institution: "BESTSELLER", category: "popular", tags: ["popular", "philosophy"],
+    id: 33, coverImg: "covers/book_33.jpg", callNo: "SUBTLE", institution: "BESTSELLER", category: "popular", tags: ["popular", "philosophy"],
     title: "The Subtle Art of Not Giving a F*ck", author: "Mark Manson · 2016 (15M+ Copies Sold)",
     kind: "Modern Mindset Bestseller", duration: "224 Pages · Open Library Lending",
     spineBg: "#7C2D12", spineAccent: "#FDE68A",
@@ -512,7 +512,7 @@ window.WL_CATALOG = [
     url: "https://openlibrary.org/search?q=Subtle+Art+Mark+Manson&mode=ebooks", cta: "Open Edition on Open Library"
   },
   {
-    id: 34, callNo: "ANIMAL", institution: "BESTSELLER", category: "popular", tags: ["popular", "classics", "philosophy"],
+    id: 34, coverImg: "covers/book_34.jpg", callNo: "ANIMAL", institution: "BESTSELLER", category: "popular", tags: ["popular", "classics", "philosophy"],
     title: "Animal Farm", author: "George Orwell · 1945 (Political Fable Classic)",
     kind: "Timeless Satirical Novella", duration: "112 Pages · 2-Hour Read",
     spineBg: "#4B1B1D", spineAccent: "#F2C97D",
@@ -521,7 +521,7 @@ window.WL_CATALOG = [
     url: "https://openlibrary.org/search?q=Animal+Farm+George+Orwell&mode=ebooks", cta: "Borrow & Read on Open Library"
   },
   {
-    id: 35, callNo: "SHINING", institution: "BESTSELLER", category: "popular", tags: ["popular"],
+    id: 35, coverImg: "covers/book_35.jpg", callNo: "SHINING", institution: "BESTSELLER", category: "popular", tags: ["popular"],
     title: "The Shining", author: "Stephen King · 1977 (Horror Masterpiece)",
     kind: "Iconic Winter Thriller", duration: "447 Pages · Open Library Lending",
     spineBg: "#33161E", spineAccent: "#FCA5A5",
@@ -530,7 +530,7 @@ window.WL_CATALOG = [
     url: "https://openlibrary.org/search?q=The+Shining+Stephen+King&mode=ebooks", cta: "Borrow & Read on Open Library"
   },
   {
-    id: 36, callNo: "PG-11", institution: "BESTSELLER", category: "popular", tags: ["popular", "classics"],
+    id: 36, coverImg: "covers/book_36.jpg", callNo: "PG-11", institution: "BESTSELLER", category: "popular", tags: ["popular", "classics"],
     title: "Alice's Adventures in Wonderland", author: "Lewis Carroll · 1865 (100M+ Copies Sold)",
     kind: "Full Public Domain Classic", duration: "12 Chapters · Instant Free Reader",
     spineBg: "#1F2640", spineAccent: "#C4B5FD",
@@ -539,7 +539,7 @@ window.WL_CATALOG = [
     url: "https://www.gutenberg.org/ebooks/11", cta: "Read Full Book Free"
   },
   {
-    id: 37, callNo: "PG-996", institution: "BESTSELLER", category: "popular", tags: ["popular", "classics"],
+    id: 37, coverImg: "covers/book_37.jpg", callNo: "PG-996", institution: "BESTSELLER", category: "popular", tags: ["popular", "classics"],
     title: "Don Quixote", author: "Miguel de Cervantes · 1605 (500M+ Copies)",
     kind: "Full Public Domain Masterpiece", duration: "Unabridged · Instant Free Reader",
     spineBg: "#4B2B17", spineAccent: "#F4CE85",
@@ -550,7 +550,7 @@ window.WL_CATALOG = [
 
   // ===== IVY LEAGUE, AI, WEALTH, PHILOSOPHY & CLASSIC VAULT =====
   {
-    id: 38, callNo: "KARPATHY", institution: "AI LAB", category: "ai", tags: ["ai"],
+    id: 38, coverImg: "covers/course_38.svg", callNo: "KARPATHY", institution: "AI LAB", category: "ai", tags: ["ai"],
     title: "Neural Networks: Zero to Hero", author: "Andrej Karpathy · Former OpenAI & Tesla AI",
     kind: "Hands-On Video Series + Code", duration: "8 Deep Build-From-Scratch Sessions",
     spineBg: "#14263C", spineAccent: "#7DD3FC",
@@ -559,7 +559,7 @@ window.WL_CATALOG = [
     url: "https://karpathy.ai/zero-to-hero.html", cta: "Launch Zero to Hero Free"
   },
   {
-    id: 39, callNo: "ECON 252", institution: "YALE", category: "wealth", tags: ["ivy", "wealth"],
+    id: 39, coverImg: "covers/course_39.svg", callNo: "ECON 252", institution: "YALE", category: "wealth", tags: ["ivy", "wealth"],
     title: "Yale Financial Markets", author: "Prof. Robert Shiller (Nobel Laureate) · Yale",
     kind: "Open Yale Full Course", duration: "23 Lectures · Free Full Archive",
     spineBg: "#13294B", spineAccent: "#E8C170",
@@ -568,7 +568,7 @@ window.WL_CATALOG = [
     url: "https://oyc.yale.edu/economics/econ-252-11", cta: "Open Yale Course Free"
   },
   {
-    id: 40, callNo: "18.06", institution: "MIT", category: "ivy", tags: ["ivy", "ai"],
+    id: 40, coverImg: "covers/course_40.svg", callNo: "18.06", institution: "MIT", category: "ivy", tags: ["ivy", "ai"],
     title: "MIT 18.06: Linear Algebra", author: "Prof. Gilbert Strang · MIT OCW",
     kind: "MIT Legendary Video Course", duration: "35 Lectures + Exams & Solutions",
     spineBg: "#1E2B24", spineAccent: "#D8B979",
@@ -577,7 +577,7 @@ window.WL_CATALOG = [
     url: "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/", cta: "Watch MIT 18.06 Free"
   },
   {
-    id: 41, callNo: "YC-2027", institution: "STARTUPS", category: "wealth", tags: ["wealth", "ai"],
+    id: 41, coverImg: "covers/course_41.svg", callNo: "YC-2027", institution: "STARTUPS", category: "wealth", tags: ["wealth", "ai"],
     title: "Y Combinator Startup School", author: "Paul Graham, Michael Seibel & YC Partners",
     kind: "Complete Founder Curriculum", duration: "25+ Lectures + Founder Essays",
     spineBg: "#7C3515", spineAccent: "#FDE0A6",
@@ -586,7 +586,7 @@ window.WL_CATALOG = [
     url: "https://www.startupschool.org/curriculum", cta: "Open YC Curriculum Free"
   },
   {
-    id: 42, callNo: "JUSTICE", institution: "HARVARD", category: "philosophy", tags: ["ivy", "philosophy"],
+    id: 42, coverImg: "covers/course_42.svg", callNo: "JUSTICE", institution: "HARVARD", category: "philosophy", tags: ["ivy", "philosophy"],
     title: "Harvard Justice: What's the Right Thing to Do?", author: "Prof. Michael Sandel · Harvard University",
     kind: "Harvard Signature Lecture Series", duration: "12 Full Sanders Theatre Lectures",
     spineBg: "#4B1927", spineAccent: "#E8C170",
@@ -595,7 +595,7 @@ window.WL_CATALOG = [
     url: "https://justiceharvard.org/", cta: "Watch Harvard Justice Free"
   },
   {
-    id: 43, callNo: "PG-132", institution: "STRATEGY", category: "philosophy", tags: ["philosophy", "wealth", "classics", "popular"],
+    id: 43, coverImg: "covers/book_43.jpg", callNo: "PG-132", institution: "STRATEGY", category: "philosophy", tags: ["philosophy", "wealth", "classics", "popular"],
     title: "The Art of War", author: "Sun Tzu · Ancient Chinese Classic",
     kind: "Full Public Domain Classic", duration: "13 Chapters · 2-Hour Read",
     spineBg: "#26221C", spineAccent: "#E9BC62",
@@ -604,7 +604,7 @@ window.WL_CATALOG = [
     url: "https://www.gutenberg.org/ebooks/132", cta: "Read The Art of War Free"
   },
   {
-    id: 44, callNo: "COS 226", institution: "PRINCETON", category: "ivy", tags: ["ivy", "ai"],
+    id: 44, coverImg: "covers/course_44.svg", callNo: "COS 226", institution: "PRINCETON", category: "ivy", tags: ["ivy", "ai"],
     title: "Princeton Algorithms I & II", author: "Prof. Robert Sedgewick & Kevin Wayne · Princeton",
     kind: "Full Online Textbook + Lectures", duration: "Complete Open Book + Video Course",
     spineBg: "#1F262E", spineAccent: "#F59E0B",
@@ -613,7 +613,7 @@ window.WL_CATALOG = [
     url: "https://algs4.cs.princeton.edu/home/", cta: "Open Princeton Book Free"
   },
   {
-    id: 45, callNo: "CS50AI", institution: "HARVARD", category: "ai", tags: ["ivy", "ai"],
+    id: 45, coverImg: "covers/course_45.svg", callNo: "CS50AI", institution: "HARVARD", category: "ai", tags: ["ivy", "ai"],
     title: "CS50's Introduction to AI with Python", author: "Brian Yu & David Malan · Harvard",
     kind: "Full University Course", duration: "7 Weeks · Python Projects",
     spineBg: "#6E1D2A", spineAccent: "#F2C97D",
@@ -622,7 +622,7 @@ window.WL_CATALOG = [
     url: "https://cs50.harvard.edu/ai/", cta: "Start Harvard CS50 AI Free"
   },
   {
-    id: 46, callNo: "STAT 110", institution: "HARVARD", category: "ivy", tags: ["ivy", "ai", "wealth"],
+    id: 46, coverImg: "covers/course_46.svg", callNo: "STAT 110", institution: "HARVARD", category: "ivy", tags: ["ivy", "ai", "wealth"],
     title: "Harvard Stat 110: Probability", author: "Prof. Joe Blitzstein · Harvard",
     kind: "Full Course + Free PDF Book", duration: "34 Lectures + Free Textbook",
     spineBg: "#561822", spineAccent: "#E8C170",
@@ -631,7 +631,7 @@ window.WL_CATALOG = [
     url: "https://projects.iq.harvard.edu/stat110/home", cta: "Open Harvard Stat 110 Free"
   },
   {
-    id: 47, callNo: "CS231N", institution: "STANFORD", category: "ai", tags: ["ivy", "ai"],
+    id: 47, coverImg: "covers/course_47.svg", callNo: "CS231N", institution: "STANFORD", category: "ai", tags: ["ivy", "ai"],
     title: "Stanford CS231n: Deep Learning for Computer Vision", author: "Fei-Fei Li & Justin Johnson · Stanford",
     kind: "Stanford Course + Legendary Notes", duration: "16 Lectures + Assignments",
     spineBg: "#6B1D1D", spineAccent: "#F3D19C",
@@ -640,7 +640,7 @@ window.WL_CATALOG = [
     url: "https://cs231n.stanford.edu/", cta: "Open Stanford CS231n Free"
   },
   {
-    id: 48, callNo: "CS224N", institution: "STANFORD", category: "ai", tags: ["ivy", "ai"],
+    id: 48, coverImg: "covers/course_48.svg", callNo: "CS224N", institution: "STANFORD", category: "ai", tags: ["ivy", "ai"],
     title: "Stanford CS224n: NLP with Deep Learning", author: "Prof. Christopher Manning · Stanford",
     kind: "Full Stanford Course", duration: "20 Lectures + Transformer Labs",
     spineBg: "#5A1820", spineAccent: "#E8C170",
@@ -649,7 +649,7 @@ window.WL_CATALOG = [
     url: "https://web.stanford.edu/class/cs224n/", cta: "Open Stanford CS224n Free"
   },
   {
-    id: 49, callNo: "MIT-MISS", institution: "MIT", category: "ai", tags: ["ivy", "ai"],
+    id: 49, coverImg: "covers/course_49.svg", callNo: "MIT-MISS", institution: "MIT", category: "ai", tags: ["ivy", "ai"],
     title: "MIT: The Missing Semester of Your CS Education", author: "MIT CSAIL Instructors",
     kind: "Practical Engineering Course", duration: "11 Focused Lectures",
     spineBg: "#153230", spineAccent: "#6EE7B7",
@@ -658,7 +658,7 @@ window.WL_CATALOG = [
     url: "https://missing.csail.mit.edu/", cta: "Open Missing Semester Free"
   },
   {
-    id: 50, callNo: "6.5840", institution: "MIT", category: "ivy", tags: ["ivy", "ai"],
+    id: 50, coverImg: "covers/course_50.svg", callNo: "6.5840", institution: "MIT", category: "ivy", tags: ["ivy", "ai"],
     title: "MIT 6.5840: Distributed Systems", author: "Prof. Robert Morris · MIT",
     kind: "Graduate Systems Course", duration: "20 Lectures + Raft/MapReduce Labs",
     spineBg: "#1A2E2B", spineAccent: "#A7F3D0",
@@ -667,7 +667,7 @@ window.WL_CATALOG = [
     url: "https://pdos.csail.mit.edu/6.824/", cta: "Open MIT Distributed Systems"
   },
   {
-    id: 51, callNo: "FAST.AI", institution: "AI LAB", category: "ai", tags: ["ai"],
+    id: 51, coverImg: "covers/course_51.svg", callNo: "FAST.AI", institution: "AI LAB", category: "ai", tags: ["ai"],
     title: "Practical Deep Learning for Coders", author: "Jeremy Howard · fast.ai",
     kind: "Top-Down Practical AI Course", duration: "2 Parts · Full Video + Free Book",
     spineBg: "#112A3E", spineAccent: "#38BDF8",
@@ -676,7 +676,7 @@ window.WL_CATALOG = [
     url: "https://course.fast.ai/", cta: "Start fast.ai Free"
   },
   {
-    id: 52, callNo: "FULLSTACK", institution: "HELSINKI", category: "ai", tags: ["ai"],
+    id: 52, coverImg: "covers/course_52.svg", callNo: "FULLSTACK", institution: "HELSINKI", category: "ai", tags: ["ai"],
     title: "Full Stack Open (React, Node, TypeScript, GraphQL)", author: "University of Helsinki",
     kind: "Full Modern Web Curriculum", duration: "14 Parts · Free Certificate",
     spineBg: "#18283B", spineAccent: "#93C5FD",
@@ -685,7 +685,7 @@ window.WL_CATALOG = [
     url: "https://fullstackopen.com/en/", cta: "Start Full Stack Open Free"
   },
   {
-    id: 53, callNo: "PSYC 110", institution: "YALE", category: "philosophy", tags: ["ivy", "philosophy"],
+    id: 53, coverImg: "covers/course_53.svg", callNo: "PSYC 110", institution: "YALE", category: "philosophy", tags: ["ivy", "philosophy"],
     title: "Yale: Introduction to Psychology", author: "Prof. Paul Bloom · Yale University",
     kind: "Open Yale Full Course", duration: "20 Lectures · Free Full Archive",
     spineBg: "#142645", spineAccent: "#E8C170",
@@ -694,7 +694,7 @@ window.WL_CATALOG = [
     url: "https://oyc.yale.edu/psychology/psyc-110", cta: "Watch Yale Psychology Free"
   },
   {
-    id: 54, callNo: "PHIL 176", institution: "YALE", category: "philosophy", tags: ["ivy", "philosophy"],
+    id: 54, coverImg: "covers/course_54.svg", callNo: "PHIL 176", institution: "YALE", category: "philosophy", tags: ["ivy", "philosophy"],
     title: "Yale: Death (Philosophy of Existence & Meaning)", author: "Prof. Shelly Kagan · Yale University",
     kind: "Open Yale Classic Series", duration: "26 Lectures",
     spineBg: "#1B2336", spineAccent: "#F1C97A",
@@ -703,7 +703,7 @@ window.WL_CATALOG = [
     url: "https://oyc.yale.edu/death/phil-176", cta: "Open Yale PHIL 176 Free"
   },
   {
-    id: 55, callNo: "ECON 159", institution: "YALE", category: "wealth", tags: ["ivy", "wealth", "philosophy"],
+    id: 55, coverImg: "covers/course_55.svg", callNo: "ECON 159", institution: "YALE", category: "wealth", tags: ["ivy", "wealth", "philosophy"],
     title: "Yale: Game Theory", author: "Prof. Ben Polak · Yale University",
     kind: "Open Yale Full Course", duration: "24 Lectures + Problem Sets",
     spineBg: "#162A44", spineAccent: "#D8B979",
@@ -712,7 +712,7 @@ window.WL_CATALOG = [
     url: "https://oyc.yale.edu/economics/econ-159", cta: "Watch Yale Game Theory Free"
   },
   {
-    id: 56, callNo: "PG-ESSAYS", institution: "STARTUPS", category: "wealth", tags: ["wealth", "ai"],
+    id: 56, coverImg: "covers/course_56.svg", callNo: "PG-ESSAYS", institution: "STARTUPS", category: "wealth", tags: ["wealth", "ai"],
     title: "Paul Graham: Complete Essays Archive", author: "Paul Graham · Co-Founder of Y Combinator",
     kind: "220+ Free Essays", duration: "Read Online · Timeless Canon",
     spineBg: "#6B2E14", spineAccent: "#F8D49A",
@@ -721,7 +721,7 @@ window.WL_CATALOG = [
     url: "https://paulgraham.com/articles.html", cta: "Read Paul Graham Free"
   },
   {
-    id: 57, callNo: "ALMANACK", institution: "WEALTH", category: "wealth", tags: ["wealth", "philosophy", "popular"],
+    id: 57, coverImg: "covers/book_57.jpg", callNo: "ALMANACK", institution: "WEALTH", category: "wealth", tags: ["wealth", "philosophy", "popular"],
     title: "The Almanack of Naval Ravikant", author: "Eric Jorgenson · Official Free Edition",
     kind: "Official Free Full Book", duration: "242 Pages · Free PDF & Web",
     spineBg: "#1C2A24", spineAccent: "#E8C170",
@@ -730,7 +730,7 @@ window.WL_CATALOG = [
     url: "https://www.navalmanack.com/", cta: "Read Official Free Edition"
   },
   {
-    id: 58, callNo: "DAMODARAN", institution: "NYU STERN", category: "wealth", tags: ["wealth", "ivy"],
+    id: 58, coverImg: "covers/course_58.svg", callNo: "DAMODARAN", institution: "NYU STERN", category: "wealth", tags: ["wealth", "ivy"],
     title: "Valuation & Corporate Finance (Full MBA Course)", author: "Prof. Aswath Damodaran · NYU Stern",
     kind: "Full MBA Curriculum + Spreadsheets", duration: "26 Sessions + Free Excel Models",
     spineBg: "#2E1C44", spineAccent: "#E9C87B",
@@ -739,7 +739,7 @@ window.WL_CATALOG = [
     url: "https://pages.stern.nyu.edu/~adamodar/", cta: "Open NYU Valuation Free"
   },
   {
-    id: 59, callNo: "8.01X", institution: "MIT", category: "ivy", tags: ["ivy"],
+    id: 59, coverImg: "covers/course_59.svg", callNo: "8.01X", institution: "MIT", category: "ivy", tags: ["ivy"],
     title: "MIT 8.01 / 8.02: Classical Mechanics & Electromagnetism", author: "MIT OpenCourseWare Physics",
     kind: "Full MIT Physics Sequence", duration: "70+ Lectures + Problem Sets",
     spineBg: "#1E2B38", spineAccent: "#7DD3FC",
@@ -748,7 +748,7 @@ window.WL_CATALOG = [
     url: "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/", cta: "Open MIT Physics Free"
   },
   {
-    id: 60, callNo: "FEYNMAN", institution: "CALTECH", category: "ivy", tags: ["ivy", "philosophy"],
+    id: 60, coverImg: "covers/book_60.jpg", callNo: "FEYNMAN", institution: "CALTECH", category: "ivy", tags: ["ivy", "philosophy"],
     title: "The Feynman Lectures on Physics (Volumes I-III)", author: "Richard P. Feynman · Caltech Official Free Site",
     kind: "Official Free Complete 3-Volume Set", duration: "115 Iconic Chapters · Free Web",
     spineBg: "#5B2918", spineAccent: "#F4CE85",
@@ -757,7 +757,7 @@ window.WL_CATALOG = [
     url: "https://www.feynmanlectures.caltech.edu/", cta: "Read Feynman Lectures Free"
   },
   {
-    id: 61, callNo: "PG-28054", institution: "CLASSIC", category: "classics", tags: ["classics", "philosophy"],
+    id: 61, coverImg: "covers/book_61.jpg", callNo: "PG-28054", institution: "CLASSIC", category: "classics", tags: ["classics", "philosophy"],
     title: "The Brothers Karamazov", author: "Fyodor Dostoevsky · 1880",
     kind: "Full Public Domain Masterpiece", duration: "800 Pages · Free Full Book",
     spineBg: "#391A25", spineAccent: "#E8C170",
@@ -766,7 +766,7 @@ window.WL_CATALOG = [
     url: "https://www.gutenberg.org/ebooks/28054", cta: "Read Full Book Free"
   },
   {
-    id: 62, callNo: "PG-1232", institution: "STRATEGY", category: "philosophy", tags: ["philosophy", "wealth", "classics"],
+    id: 62, coverImg: "covers/book_62.jpg", callNo: "PG-1232", institution: "STRATEGY", category: "philosophy", tags: ["philosophy", "wealth", "classics"],
     title: "The Prince", author: "Niccolo Machiavelli · 1532",
     kind: "Full Public Domain Classic", duration: "110 Pages · 3-Hour Read",
     spineBg: "#331D1E", spineAccent: "#E8B968",
@@ -775,7 +775,7 @@ window.WL_CATALOG = [
     url: "https://www.gutenberg.org/ebooks/1232", cta: "Read The Prince Free"
   },
   {
-    id: 63, callNo: "PG-1497", institution: "PHILOSOPHY", category: "philosophy", tags: ["philosophy", "classics"],
+    id: 63, coverImg: "covers/book_63.jpg", callNo: "PG-1497", institution: "PHILOSOPHY", category: "philosophy", tags: ["philosophy", "classics"],
     title: "The Republic", author: "Plato · 375 BC",
     kind: "Full Public Domain Classic", duration: "10 Books · Free Full Text",
     spineBg: "#222938", spineAccent: "#E5C07B",
@@ -784,7 +784,7 @@ window.WL_CATALOG = [
     url: "https://www.gutenberg.org/ebooks/1497", cta: "Read The Republic Free"
   },
   {
-    id: 64, callNo: "SENECA", institution: "PHILOSOPHY", category: "philosophy", tags: ["philosophy", "classics"],
+    id: 64, coverImg: "covers/book_64.jpg", callNo: "SENECA", institution: "PHILOSOPHY", category: "philosophy", tags: ["philosophy", "classics"],
     title: "Letters from a Stoic (Epistulae Morales)", author: "Lucius Annaeus Seneca",
     kind: "Full Public Domain Letters", duration: "124 Short Letters · Free Online",
     spineBg: "#252A26", spineAccent: "#D9B872",
@@ -793,7 +793,7 @@ window.WL_CATALOG = [
     url: "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius", cta: "Read Seneca's Letters Free"
   },
   {
-    id: 65, callNo: "PG-1998", institution: "PHILOSOPHY", category: "philosophy", tags: ["philosophy", "classics"],
+    id: 65, coverImg: "covers/book_65.jpg", callNo: "PG-1998", institution: "PHILOSOPHY", category: "philosophy", tags: ["philosophy", "classics"],
     title: "Thus Spoke Zarathustra", author: "Friedrich Nietzsche · 1883",
     kind: "Full Public Domain Classic", duration: "Full Philosophical Novel",
     spineBg: "#2C1E2F", spineAccent: "#E8C170",
@@ -802,7 +802,7 @@ window.WL_CATALOG = [
     url: "https://www.gutenberg.org/ebooks/1998", cta: "Read Full Book Free"
   },
   {
-    id: 66, callNo: "PG-5200", institution: "CLASSIC", category: "classics", tags: ["classics", "philosophy"],
+    id: 66, coverImg: "covers/book_66.jpg", callNo: "PG-5200", institution: "CLASSIC", category: "classics", tags: ["classics", "philosophy"],
     title: "Metamorphosis", author: "Franz Kafka · 1915",
     kind: "Full Public Domain Novella", duration: "70 Pages · 1-Evening Read",
     spineBg: "#2B2622", spineAccent: "#E0B46A",
@@ -811,7 +811,7 @@ window.WL_CATALOG = [
     url: "https://www.gutenberg.org/ebooks/5200", cta: "Read Metamorphosis Free"
   },
   {
-    id: 67, callNo: "PG-84", institution: "CLASSIC", category: "classics", tags: ["classics", "ai"],
+    id: 67, coverImg: "covers/book_67.jpg", callNo: "PG-84", institution: "CLASSIC", category: "classics", tags: ["classics", "ai"],
     title: "Frankenstein; Or, The Modern Prometheus", author: "Mary Shelley · 1818",
     kind: "Full Public Domain Novel", duration: "280 Pages · Free Full Book",
     spineBg: "#182A29", spineAccent: "#86EFAC",
@@ -820,7 +820,7 @@ window.WL_CATALOG = [
     url: "https://www.gutenberg.org/ebooks/84", cta: "Read Frankenstein Free"
   },
   {
-    id: 68, callNo: "PG-1184", institution: "CLASSIC", category: "classics", tags: ["classics", "popular"],
+    id: 68, coverImg: "covers/book_68.jpg", callNo: "PG-1184", institution: "CLASSIC", category: "classics", tags: ["classics", "popular"],
     title: "The Count of Monte Cristo", author: "Alexandre Dumas · 1844",
     kind: "Full Public Domain Epic", duration: "1,200 Pages · Ultimate Page-Turner",
     spineBg: "#1C2438", spineAccent: "#F3CE82",
@@ -829,7 +829,7 @@ window.WL_CATALOG = [
     url: "https://www.gutenberg.org/ebooks/1184", cta: "Read Monte Cristo Free"
   },
   {
-    id: 69, callNo: "PG-1661", institution: "CLASSIC", category: "classics", tags: ["classics", "popular"],
+    id: 69, coverImg: "covers/book_69.jpg", callNo: "PG-1661", institution: "CLASSIC", category: "classics", tags: ["classics", "popular"],
     title: "The Adventures of Sherlock Holmes", author: "Arthur Conan Doyle · 1892",
     kind: "12 Classic Detective Stories", duration: "300 Pages · Cozy Winter Reads",
     spineBg: "#2F221A", spineAccent: "#E8C170",
@@ -838,7 +838,7 @@ window.WL_CATALOG = [
     url: "https://www.gutenberg.org/ebooks/1661", cta: "Read Sherlock Holmes Free"
   },
   {
-    id: 70, callNo: "PG-1342", institution: "CLASSIC", category: "classics", tags: ["classics", "popular"],
+    id: 70, coverImg: "covers/book_70.jpg", callNo: "PG-1342", institution: "CLASSIC", category: "classics", tags: ["classics", "popular"],
     title: "Pride and Prejudice", author: "Jane Austen · 1813",
     kind: "Full Public Domain Novel", duration: "380 Pages · Free Full Book",
     spineBg: "#42202E", spineAccent: "#F4D19B",
@@ -847,7 +847,7 @@ window.WL_CATALOG = [
     url: "https://www.gutenberg.org/ebooks/1342", cta: "Read Full Novel Free"
   },
   {
-    id: 71, callNo: "PG-174", institution: "CLASSIC", category: "classics", tags: ["classics", "philosophy"],
+    id: 71, coverImg: "covers/book_71.jpg", callNo: "PG-174", institution: "CLASSIC", category: "classics", tags: ["classics", "philosophy"],
     title: "The Picture of Dorian Gray", author: "Oscar Wilde · 1890",
     kind: "Full Public Domain Novel", duration: "240 Pages · Free Full Book",
     spineBg: "#1F2623", spineAccent: "#E2C07A",
@@ -856,7 +856,7 @@ window.WL_CATALOG = [
     url: "https://www.gutenberg.org/ebooks/174", cta: "Read Dorian Gray Free"
   },
   {
-    id: 72, callNo: "PG-2600", institution: "CLASSIC", category: "classics", tags: ["classics", "philosophy"],
+    id: 72, coverImg: "covers/book_72.jpg", callNo: "PG-2600", institution: "CLASSIC", category: "classics", tags: ["classics", "philosophy"],
     title: "War and Peace", author: "Leo Tolstoy · 1869",
     kind: "Full Public Domain Epic", duration: "1,225 Pages · 2027 Reading Goal",
     spineBg: "#28232E", spineAccent: "#E8C170",
@@ -865,7 +865,7 @@ window.WL_CATALOG = [
     url: "https://www.gutenberg.org/ebooks/2600", cta: "Read War and Peace Free"
   },
   {
-    id: 73, callNo: "PG-345", institution: "CLASSIC", category: "classics", tags: ["classics"],
+    id: 73, coverImg: "covers/book_73.jpg", callNo: "PG-345", institution: "CLASSIC", category: "classics", tags: ["classics"],
     title: "Dracula", author: "Bram Stoker · 1897",
     kind: "Full Public Domain Gothic Novel", duration: "418 Pages · Free Full Book",
     spineBg: "#3D1218", spineAccent: "#E8B974",
@@ -874,7 +874,7 @@ window.WL_CATALOG = [
     url: "https://www.gutenberg.org/ebooks/345", cta: "Read Dracula Free"
   },
   {
-    id: 74, callNo: "PG-2701", institution: "CLASSIC", category: "classics", tags: ["classics", "philosophy"],
+    id: 74, coverImg: "covers/book_74.jpg", callNo: "PG-2701", institution: "CLASSIC", category: "classics", tags: ["classics", "philosophy"],
     title: "Moby-Dick; Or, The Whale", author: "Herman Melville · 1851",
     kind: "Full Public Domain Classic", duration: "635 Pages · Free Full Book",
     spineBg: "#132936", spineAccent: "#7DD3FC",
@@ -883,7 +883,7 @@ window.WL_CATALOG = [
     url: "https://www.gutenberg.org/ebooks/2701", cta: "Read Moby-Dick Free"
   },
   {
-    id: 75, callNo: "OSSU-CS", institution: "OPEN CS", category: "ivy", tags: ["ivy", "ai"],
+    id: 75, coverImg: "covers/course_75.svg", callNo: "OSSU-CS", institution: "OPEN CS", category: "ivy", tags: ["ivy", "ai"],
     title: "OSSU: Complete Free 4-Year Computer Science Degree", author: "Open Source Society University",
     kind: "Full Self-Taught CS Roadmap", duration: "MIT · Harvard · Princeton · Stanford",
     spineBg: "#172E28", spineAccent: "#34D399",
@@ -892,7 +892,7 @@ window.WL_CATALOG = [
     url: "https://github.com/ossu/computer-science", cta: "Open OSSU Roadmap Free"
   },
   {
-    id: 76, callNo: "OSTEP", institution: "SYSTEMS", category: "ai", tags: ["ivy", "ai"],
+    id: 76, coverImg: "covers/course_76.svg", callNo: "OSTEP", institution: "SYSTEMS", category: "ai", tags: ["ivy", "ai"],
     title: "Operating Systems: Three Easy Pieces", author: "Remzi & Andrea Arpaci-Dusseau · UW-Madison",
     kind: "Free Full Systems Textbook", duration: "50+ Chapters · Free PDFs",
     spineBg: "#1D2638", spineAccent: "#93C5FD",
@@ -901,7 +901,7 @@ window.WL_CATALOG = [
     url: "https://pages.cs.wisc.edu/~remzi/OSTEP/", cta: "Read OSTEP Book Free"
   },
   {
-    id: 77, callNo: "DDIA-SYS", institution: "SYSTEMS", category: "ai", tags: ["ai"],
+    id: 77, coverImg: "covers/course_77.svg", callNo: "DDIA-SYS", institution: "SYSTEMS", category: "ai", tags: ["ai"],
     title: "System Design Primer (300K+ GitHub Stars)", author: "Donne Martin · Open Source",
     kind: "Interactive Architecture Guide", duration: "Complete Diagrams + Flashcards",
     spineBg: "#162A34", spineAccent: "#6EE7B7",
@@ -910,7 +910,7 @@ window.WL_CATALOG = [
     url: "https://github.com/donnemartin/system-design-primer", cta: "Open System Design Free"
   },
   {
-    id: 78, callNo: "ELQ-JS", institution: "CODING", category: "ai", tags: ["ai"],
+    id: 78, coverImg: "covers/book_78.jpg", callNo: "ELQ-JS", institution: "CODING", category: "ai", tags: ["ai"],
     title: "Eloquent JavaScript (4th Edition)", author: "Marijn Haverbeke · Official Free Book",
     kind: "Interactive Online Book + Sandbox", duration: "21 Chapters · Live Code",
     spineBg: "#332B14", spineAccent: "#F6D56F",
@@ -919,7 +919,7 @@ window.WL_CATALOG = [
     url: "https://eloquentjavascript.net/", cta: "Read Eloquent JS Free"
   },
   {
-    id: 79, callNo: "CRAFT-INT", institution: "CODING", category: "ai", tags: ["ai"],
+    id: 79, coverImg: "covers/book_79.jpg", callNo: "CRAFT-INT", institution: "CODING", category: "ai", tags: ["ai"],
     title: "Crafting Interpreters", author: "Robert Nystrom · Official Free Web Book",
     kind: "Full Illustrated Book", duration: "30 Chapters · Hand-Drawn Diagrams",
     spineBg: "#342219", spineAccent: "#F3BE78",
@@ -928,7 +928,7 @@ window.WL_CATALOG = [
     url: "https://craftinginterpreters.com/", cta: "Read Crafting Interpreters"
   },
   {
-    id: 80, callNo: "STND-EBK", institution: "CURATED", category: "classics", tags: ["classics", "philosophy"],
+    id: 80, coverImg: "covers/course_80.svg", callNo: "STND-EBK", institution: "CURATED", category: "classics", tags: ["classics", "philosophy"],
     title: "Standard Ebooks: 1,100+ Hand-Typeset Classics", author: "Standard Ebooks Volunteer Typography",
     kind: "Luxury Free Ebook Collection", duration: "1,100+ Proofread Books · Free EPUB",
     spineBg: "#242228", spineAccent: "#E8C170",
@@ -937,7 +937,7 @@ window.WL_CATALOG = [
     url: "https://standardebooks.org/ebooks", cta: "Browse Standard Ebooks"
   },
   {
-    id: 81, callNo: "GUTENBERG", institution: "75,000+", category: "classics", tags: ["classics", "philosophy"],
+    id: 81, coverImg: "covers/course_81.svg", callNo: "GUTENBERG", institution: "75,000+", category: "classics", tags: ["classics", "philosophy"],
     title: "Project Gutenberg: 75,000+ Free Public Domain Books", author: "World's First Digital Library (est. 1971)",
     kind: "Full 75,000+ Book Vault", duration: "HTML · EPUB · Kindle · Plain Text",
     spineBg: "#1F2E22", spineAccent: "#A7F3D0",
@@ -946,7 +946,7 @@ window.WL_CATALOG = [
     url: "https://www.gutenberg.org/", cta: "Explore 75,000+ Books"
   },
   {
-    id: 82, callNo: "MIT-OCW", institution: "MIT", category: "ivy", tags: ["ivy", "ai", "wealth"],
+    id: 82, coverImg: "covers/course_82.svg", callNo: "MIT-OCW", institution: "MIT", category: "ivy", tags: ["ivy", "ai", "wealth"],
     title: "MIT OpenCourseWare: All 2,500+ MIT Courses", author: "Massachusetts Institute of Technology",
     kind: "Complete University Archive", duration: "2,500+ Courses · Free Forever",
     spineBg: "#18332F", spineAccent: "#6EE7B7",
@@ -955,7 +955,7 @@ window.WL_CATALOG = [
     url: "https://ocw.mit.edu/", cta: "Browse 2,500+ MIT Courses"
   },
   {
-    id: 83, callNo: "OPEN-LIB", institution: "ARCHIVE", category: "popular", tags: ["popular", "classics", "wealth", "philosophy"],
+    id: 83, coverImg: "covers/course_83.svg", callNo: "OPEN-LIB", institution: "ARCHIVE", category: "popular", tags: ["popular", "classics", "wealth", "philosophy"],
     title: "Open Library & Internet Archive Books", author: "Non-Profit Digital Library",
     kind: "Millions of Cataloged & Borrowable Books", duration: "Free Digital Lending + Public Domain",
     spineBg: "#252B36", spineAccent: "#E8C170",
@@ -964,7 +964,7 @@ window.WL_CATALOG = [
     url: "https://openlibrary.org/", cta: "Explore Open Library Free"
   },
   {
-    id: 84, callNo: "CS50W", institution: "HARVARD", category: "ai", tags: ["ivy", "ai"],
+    id: 84, coverImg: "covers/course_84.svg", callNo: "CS50W", institution: "HARVARD", category: "ai", tags: ["ivy", "ai"],
     title: "Harvard CS50W: Web Programming with Python & JS", author: "Brian Yu & David Malan · Harvard",
     kind: "Full University Course", duration: "12 Weeks · 6 Real Projects",
     spineBg: "#691E2B", spineAccent: "#F4CE85",
@@ -973,7 +973,7 @@ window.WL_CATALOG = [
     url: "https://cs50.harvard.edu/web/", cta: "Start Harvard CS50W Free"
   },
   {
-    id: 85, callNo: "STAN-183B", institution: "STANFORD", category: "wealth", tags: ["ivy", "wealth"],
+    id: 85, coverImg: "covers/course_85.svg", callNo: "STAN-183B", institution: "STANFORD", category: "wealth", tags: ["ivy", "wealth"],
     title: "Stanford CS183B: How to Start a Startup", author: "Sam Altman, Peter Thiel, Brian Chesky, Paul Graham",
     kind: "Iconic Stanford Lecture Series", duration: "20 Full Lectures · Free Archive",
     spineBg: "#5E1A22", spineAccent: "#F2CA7E",
@@ -982,7 +982,7 @@ window.WL_CATALOG = [
     url: "https://startupclass.samaltman.com/", cta: "Watch All 20 Lectures Free"
   },
   {
-    id: 86, callNo: "15.401", institution: "MIT SLOAN", category: "wealth", tags: ["ivy", "wealth"],
+    id: 86, coverImg: "covers/course_86.svg", callNo: "15.401", institution: "MIT SLOAN", category: "wealth", tags: ["ivy", "wealth"],
     title: "MIT Sloan 15.401: Finance Theory I", author: "Prof. Andrew Lo · MIT Sloan",
     kind: "Full MIT MBA Finance Course", duration: "24 Lectures + Case Studies",
     spineBg: "#1A322E", spineAccent: "#E8C170",
@@ -991,7 +991,7 @@ window.WL_CATALOG = [
     url: "https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/", cta: "Open MIT Finance Free"
   },
   {
-    id: 87, callNo: "PG-1727", institution: "CLASSIC", category: "classics", tags: ["classics"],
+    id: 87, coverImg: "covers/book_87.jpg", callNo: "PG-1727", institution: "CLASSIC", category: "classics", tags: ["classics"],
     title: "The Odyssey", author: "Homer · Classical Epic",
     kind: "Full Public Domain Epic", duration: "24 Books · Free Full Text",
     spineBg: "#1B2E3C", spineAccent: "#F3CE82",
@@ -1000,7 +1000,7 @@ window.WL_CATALOG = [
     url: "https://www.gutenberg.org/ebooks/1727", cta: "Read The Odyssey Free"
   },
   {
-    id: 88, callNo: "3B1B", institution: "MATH", category: "ai", tags: ["ai", "ivy"],
+    id: 88, coverImg: "covers/course_88.svg", callNo: "3B1B", institution: "MATH", category: "ai", tags: ["ai", "ivy"],
     title: "Essence of Linear Algebra, Calculus & Neural Nets", author: "Grant Sanderson · 3Blue1Brown",
     kind: "Visual Mathematics Masterpieces", duration: "Interactive Lessons + Videos",
     spineBg: "#162A3E", spineAccent: "#60A5FA",
@@ -1009,7 +1009,7 @@ window.WL_CATALOG = [
     url: "https://www.3blue1brown.com/", cta: "Explore 3Blue1Brown Free"
   },
   {
-    id: 89, callNo: "D2L.AI", institution: "AI BOOK", category: "ai", tags: ["ai", "ivy"],
+    id: 89, coverImg: "covers/course_89.svg", callNo: "D2L.AI", institution: "AI BOOK", category: "ai", tags: ["ai", "ivy"],
     title: "Dive into Deep Learning (Interactive Free Book)", author: "Aston Zhang, Zachary Lipton, Mu Li, Alex Smola",
     kind: "Interactive Deep Learning Textbook", duration: "Adopted by 500+ Universities",
     spineBg: "#142B35", spineAccent: "#6EE7B7",
@@ -1018,7 +1018,7 @@ window.WL_CATALOG = [
     url: "https://d2l.ai/", cta: "Read d2l.ai Book Free"
   },
   {
-    id: 90, callNo: "ARXIV-CS", institution: "RESEARCH", category: "ai", tags: ["ai", "ivy"],
+    id: 90, coverImg: "covers/course_90.svg", callNo: "ARXIV-CS", institution: "RESEARCH", category: "ai", tags: ["ai", "ivy"],
     title: "arXiv AI & Computer Science Frontier Papers", author: "Cornell University Open Preprint Archive",
     kind: "2,400,000+ Free Research Papers", duration: "Updated Daily · Full PDFs",
     spineBg: "#3D1C1E", spineAccent: "#F5C469",

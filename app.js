@@ -245,6 +245,21 @@
   function style3dBook(el, item) {
     el.style.background = `linear-gradient(145deg, ${item.spineBg} 0%, #101116 100%)`;
     el.style.color = item.spineAccent;
+    let img = el.querySelector(".book3d-cover");
+    if (item.coverImg) {
+      if (!img) {
+        img = document.createElement("img");
+        img.className = "book3d-cover";
+        el.prepend(img);
+      }
+      img.src = item.coverImg;
+      img.alt = item.title;
+      img.onerror = () => { img.remove(); el.classList.remove("has-cover"); };
+      el.classList.add("has-cover");
+    } else {
+      if (img) img.remove();
+      el.classList.remove("has-cover");
+    }
   }
 
   function selectShelfBook(id, openAction) {
