@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>read2027.live · The 2027 Midnight Library (100,000+ Free Books &amp; Ivy Courses)</title>
+<meta name="description" content="A New Year 2027 gift: 108,420+ free books and full MIT, Harvard, Stanford & Yale courses in one cozy winter reading room. Curated by @crlaze." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://read2027.live" />
+<meta property="og:title" content="read2027.live · The 2027 Midnight Library" />
+<meta property="og:description" content="108,420+ free books and full Harvard, MIT, Stanford & Yale courses in one cozy New Year 2027 reading room." />
+<meta property="og:image" content="https://read2027.live/og.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="read2027.live · The 2027 Midnight Library" />
+<meta name="twitter:description" content="100,000+ free books & full Ivy League courses for 2027." />
+<meta name="twitter:image" content="https://read2027.live/og.jpg" />
+<link rel="icon" type="image/svg+xml" href="favicon.svg" />
+<meta name="theme-color" content="#08090C" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600;1,700&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css?v=2" />
+</head>
+<body>
+  <canvas id="snowCanvas" aria-hidden="true"></canvas>
+
+  <!-- Fixed Midnight Brass Header -->
+  <header class="nav">
+    <div class="nav-inner">
+      <a href="#top" class="nav-brand">
+        <span class="nav-emblem" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F5DA95" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M2 5.5C5.5 4.2 9.2 4.5 12 7c2.8-2.5 6.5-2.8 10-1.5V19c-3.5-1.3-7.2-1-10 1.5C9.2 18 5.5 17.7 2 19V5.5z"/>
+            <line x1="12" y1="7" x2="12" y2="20.5"/>
+          </svg>
+        </span>
+        <span class="nav-domain">read2027.live</span>
+        <span class="nav-year-pill">✦ NEW YEAR 2027</span>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#shelf" class="nav-a">3D Shelf</a>
+        <a href="#vault" class="nav-a">100,000+ Vault</a>
+        <a href="#tracks" class="nav-a">2027 Tracks</a>
+        <a href="#vault" class="nav-a" id="navMyShelfLink">My 2027 Shelf <span class="nav-shelf-count" id="navShelfCount">0</span></a>
+        <button class="audio-pill" data-audio-toggle type="button" aria-pressed="false">
+          <span class="eq" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span data-audio-lbl>Fireplace &amp; Piano</span>
+        </button>
+        <button class="nav-pass-btn" id="navPassBtn" type="button">Unlock 100,000+ Gift</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <div class="wrap">
+      <!-- ARCHITECTURAL HERO -->
+      <section class="hero">
+        <div class="hero-top">
+          <div>
+            <div class="hero-kicker">❄ NEW YEAR 2027 GIFT · 108,420+ FREE BOOKS &amp; IVY COURSES</div>
+            <h1 class="hero-h1">Your 2027<br /><em>Midnight Library.</em></h1>
+            <p class="hero-sub">
+              Every <b>MIT, Harvard, Stanford &amp; Yale</b> open course plus <b>100,000+ timeless books</b> gathered inside one cozy winter reading room. Zero subscriptions, legal open-access links, ready before midnight.
+            </p>
+
+            <div class="search-capsule">
+              <span class="search-ico">⌕</span>
+              <input id="globalSearch" type="text" placeholder="Search 100,000+ books & Ivy courses (CS50, MIT AI, Dostoevsky, Stoics)..." autocomplete="off" />
+              <button class="surprise-btn" id="surpriseBtn" type="button">✨ Surprise Me</button>
+            </div>
+
+            <div class="hero-metrics">
+              <div class="hm-curator">
+                <img src="avatar.jpg" alt="@crlaze" />
+                <span>Curated by <b>@crlaze</b></span>
+              </div>
+              <span class="hm-stat"><strong>108,420+</strong> titles indexed</span>
+              <span class="hm-stat ok" id="heroUnlockStat"><strong>03</strong> open right now</span>
+            </div>
+          </div>
+
+          <!-- Arched Frosted Midnight Winter Window -->
+          <div class="window-frame">
+            <div class="window-inner">
+              <img class="window-photo" src="art_winter_study.jpg" alt="Cozy midnight winter reading desk with snow outside" />
+              <div class="window-vignette"></div>
+
+              <div class="window-top-bar">
+                <div class="countdown-pill">
+                  <span class="live-dot"></span>
+                  <span id="nyCountdown">2027 COUNTDOWN · 02D 01H 54M</span>
+                </div>
+                <span class="window-status-pill" id="windowPassPill">03 OPEN · 100K+ INSIDE</span>
+              </div>
+
+              <div class="window-bottom-dock">
+                <div class="wbd-goal">
+                  <span class="wbd-lbl" id="goalLabel">2027 GOAL · 0 / 12 SAVED</span>
+                  <div class="wbd-bar"><div class="wbd-fill" id="goalFill"></div></div>
+                </div>
+                <button class="audio-pill" data-audio-toggle type="button" aria-pressed="false">
+                  <span class="eq" aria-hidden="true"><i></i><i></i><i></i></span>
+                  <span data-audio-lbl>Fireplace &amp; Piano</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SIGNATURE CENTERPIECE: INTERACTIVE 3D WALNUT BOOKSHELF + BRASS READING LECTERN -->
+        <div class="shelf-stage" id="shelf">
+          <div class="sconce-lights" aria-hidden="true"></div>
+          <div class="shelf-hdr">
+            <div class="shelf-hdr-left">
+              <h2 class="shelf-title">The Midnight Walnut Shelf</h2>
+              <span class="shelf-hint">Hover or tap any spine to pull it from the shelf</span>
+            </div>
+            <div class="shelf-badges">
+              <span class="sb-open" id="shelfOpenBadge">● 03 Unlocked Now</span>
+              <span class="sb-lock" id="shelfLockBadge">✦ 108,420+ in Full Vault</span>
+            </div>
+          </div>
+
+          <div class="shelf-grid">
+            <div class="walnut-bay">
+              <div class="spines-row" id="spinesRow"></div>
+              <div class="walnut-plank" aria-hidden="true"></div>
+            </div>
+
+            <!-- Illuminated Reading Lectern -->
+            <div class="lectern" id="lectern">
+              <div class="book3d-wrap">
+                <div class="book3d" id="lecBook3d">
+                  <div class="book3d-frame"></div>
+                  <div class="b3d-inst" id="lecBInst">HARVARD</div>
+                  <div class="b3d-title" id="lecBTitle">CS50x: Introduction to Computer Science</div>
+                  <div class="b3d-foot" id="lecBCall">CS50X · 2027</div>
+                </div>
+              </div>
+
+              <div class="lec-info">
+                <div class="lec-meta">
+                  <span class="lec-inst" id="lecInst">HARVARD · FULL COURSE</span>
+                  <span class="lec-badge open" id="lecBadge">● Unlocked</span>
+                </div>
+                <h3 class="lec-title" id="lecTitle">CS50x: Introduction to Computer Science</h3>
+                <div class="lec-author" id="lecAuthor">Prof. David J. Malan · Harvard University</div>
+                <p class="lec-desc" id="lecDesc"></p>
+                <div class="lec-actions">
+                  <button class="btn-gold" id="lecOpenBtn" type="button">Open Free Course ↗</button>
+                  <button class="btn-save" id="lecSaveBtn" type="button" title="Save to my 2027 shelf">★ Save</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 2: 100,000+ LIVE CATALOG & IVY LEAGUE HALL -->
+      <section class="vault-sec" id="vault">
+        <div class="sec-head">
+          <div>
+            <div class="sec-eyebrow">OPEN-ACCESS ARCHIVE · IVY LEAGUE + 75,000+ PROJECT GUTENBERG LIVE API</div>
+            <h2 class="sec-h2">The <em>100,000+</em> Winter Vault</h2>
+          </div>
+          <div class="sec-status" id="vaultStatus"><b>03</b> flagship titles open now · unlock all 108,420+ with your 2027 Pass</div>
+        </div>
+
+        <div class="filter-bar">
+          <div class="filter-pills" id="filterPills">
+            <button class="fpill active" data-cat="all" type="button">All 60+ Curated</button>
+            <button class="fpill" data-cat="ivy" type="button">MIT · Harvard · Stanford</button>
+            <button class="fpill" data-cat="ai" type="button">AI &amp; 2027 Coding</button>
+            <button class="fpill" data-cat="philosophy" type="button">Philosophy &amp; Mind</button>
+            <button class="fpill" data-cat="wealth" type="button">Wealth &amp; Startups</button>
+            <button class="fpill" data-cat="classics" type="button">Classic Literature</button>
+            <button class="fpill" data-cat="saved" type="button">★ My 2027 Shelf</button>
+          </div>
+          <div class="live-api-note" id="liveApiNote">Type in search above to query 75,000+ live public books</div>
+        </div>
+
+        <div class="catalog-grid" id="catalogGrid"></div>
+      </section>
+
+      <!-- SECTION 3: 2027 NEW YEAR RESOLUTION TRACKS -->
+      <section class="tracks-sec" id="tracks">
+        <div class="sec-head">
+          <div>
+            <div class="sec-eyebrow">NEW YEAR RESOLUTIONS · ZERO FLUFF</div>
+            <h2 class="sec-h2">Pick Your <em>2027</em> Study Track</h2>
+          </div>
+          <div class="sec-status">One click to save a 6-part roadmap to your 2027 Shelf</div>
+        </div>
+        <div class="tracks-grid" id="tracksGrid"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <span><b>read2027.live</b> · New Year 2027 Open Knowledge Gift curated by <a href="https://x.com/crlaze" target="_blank" rel="noopener">@crlaze</a></span>
+      <span>100% legal open-access links: MIT OCW · Harvard CS50 · Stanford · Open Yale · Project Gutenberg · Open Library</span>
+    </div>
+  </footer>
+
+  <!-- MODAL 1: ILLUMINATED FOLIO READER & SYLLABUS -->
+  <div class="modal-bg hidden" id="folioModal" role="dialog" aria-modal="true">
+    <div class="folio-modal">
+      <div class="fm-top">
+        <div class="fm-tags">
+          <span class="fm-inst" id="fmInst">HARVARD</span>
+          <span class="fm-kind" id="fmKind">Full University Course</span>
+        </div>
+        <button class="modal-close" id="fmCloseBtn" type="button" aria-label="Close">×</button>
+      </div>
+      <div class="fm-grid">
+        <div class="fm-book-col">
+          <div class="book3d" id="fmBook3d">
+            <div class="book3d-frame"></div>
+            <div class="b3d-inst" id="fmBInst">HARVARD</div>
+            <div class="b3d-title" id="fmBTitle">CS50x</div>
+            <div class="b3d-foot" id="fmBCall">CS50X</div>
+          </div>
+          <div class="fm-duration" id="fmDuration">11 Weeks · Free Track</div>
+        </div>
+        <div>
+          <h3 class="fm-title" id="fmTitle">Title</h3>
+          <div class="fm-author" id="fmAuthor">Author</div>
+          <p class="fm-summary" id="fmSummary"></p>
+          <div class="fm-sub-lbl">WHY THIS MATTERS IN 2027</div>
+          <ol class="fm-list" id="fmTakeaways"></ol>
+          <div class="fm-cta-row">
+            <a class="btn-gold" id="fmLink" href="#" target="_blank" rel="noopener">Start Free Course ↗</a>
+            <button class="btn-save" id="fmSaveBtn" type="button">★ Save for 2027</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 2: FESTIVE 2027 WAX-SEAL LIBRARY PASS (NO BYPASS BUTTON) -->
+  <div class="modal-bg hidden" id="passModal" role="dialog" aria-modal="true">
+    <div class="pass-modal">
+      <div class="pm-banner">
+        <span class="pm-seal">✦ 2027 LIBRARY PASS · 108,420+ TITLES</span>
+        <button class="modal-close" id="pmCloseBtn" type="button" aria-label="Close">×</button>
+      </div>
+      <div class="pm-body">
+        <div class="pm-author">
+          <div class="pm-a-left">
+            <img src="avatar.jpg" alt="Crláze" />
+            <div>
+              <div class="pm-name">Crláze</div>
+              <div class="pm-handle">@crlaze · read2027.live</div>
+            </div>
+          </div>
+          <span class="pm-count-pill">2027 New Year Gift</span>
+        </div>
+
+        <h3 class="pm-title" id="pmTitle">Unlock all 108,420+ books &amp; Ivy courses</h3>
+        <p class="pm-sub">Instant browser library pass. No account, no email, full access to all 60+ MIT/Harvard/Stanford courses + live 100,000+ book search.</p>
+
+        <div class="pm-tiles">
+          <div class="pm-tile" id="pmTile1">
+            <span class="pm-t-ico">♥</span>
+            <div><div class="pm-t-lbl">Like &amp; Save</div><div class="pm-t-sub">Bookmark for 2027</div></div>
+          </div>
+          <div class="pm-tile" id="pmTile2">
+            <span class="pm-t-ico">↗</span>
+            <div><div class="pm-t-lbl">Share → Copy link</div><div class="pm-t-sub">Includes ?s= tag</div></div>
+          </div>
+        </div>
+
+        <div class="pm-prog">
+          <span class="pm-seg active" id="pmSeg1"></span>
+          <span class="pm-seg" id="pmSeg2"></span>
+        </div>
+
+        <!-- Step 1: Share -> Copy link (?s= check) -->
+        <div id="pmStep1">
+          <div class="pm-row-hdr">
+            <span>Step 1 · Paste @crlaze post share link</span>
+          </div>
+          <p class="pm-hint">On the <b>@crlaze</b> post you came from, tap <b>Share → Copy link</b> (includes <b>?s=</b>), then paste it below.</p>
+          <div class="pm-input-box">
+            <input id="pmUrlInput" type="text" placeholder="x.com/crlaze/status/...?s=20" autocomplete="off" />
+            <button class="pm-paste" id="pmPasteBtn" type="button">Paste</button>
+          </div>
+          <div class="pm-err" id="pmErr"></div>
+          <button class="pm-cta" id="pmContinueBtn" type="button">Continue to Step 2 →</button>
+        </div>
+
+        <!-- Step 2: Follow @crlaze -->
+        <div id="pmStep2" class="hidden">
+          <div class="pm-row-hdr">
+            <span>Step 2 · Follow @crlaze on X</span>
+            <span style="color:var(--pine);font-family:var(--mono);font-size:11px;">Step 1 Verified ✓</span>
+          </div>
+          <p class="pm-hint">Tap Follow below to issue your <b>2027 Midnight Library Pass</b> automatically in 4 seconds.</p>
+          <a class="pm-cta" id="pmFollowBtn" href="https://x.com/intent/follow?screen_name=crlaze" target="_blank" rel="noopener" style="margin-top:12px;">Follow @crlaze on X ↗</a>
+          <div class="pm-verify hidden" id="pmVerifyWrap">
+            <div class="pm-vbar"><div class="pm-vfill" id="pmVerifyFill"></div></div>
+            <div class="pm-vtxt" id="pmVerifyTxt">Issuing 2027 Library Pass...</div>
+          </div>
+          <button class="pm-back" id="pmBackBtn" type="button">← Back to Step 1</button>
+        </div>
+
+        <!-- Done -->
+        <div id="pmDone" class="hidden">
+          <div class="pm-row-hdr" style="margin-top:14px;">
+            <span style="color:var(--pine);">✓ 2027 Library Pass Issued</span>
+            <span style="font-family:var(--mono);font-size:11px;color:var(--gold-hi);">108,420+ OPEN</span>
+          </div>
+          <p class="pm-hint" style="margin-top:8px;">Happy New Year 2027. Every MIT, Harvard, Stanford &amp; Yale course plus live 100,000+ book search is now unlocked.</p>
+          <button class="pm-cta" id="pmEnterBtn" type="button" style="margin-top:14px;">Enter 2027 Library ↓</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="catalog.js?v=2"></script>
+  <script src="winter_audio.js?v=2"></script>
+  <script src="app.js?v=2"></script>
+</body>
+</html>
