@@ -230,7 +230,7 @@
       btn.style.color = item.spineAccent;
       btn.innerHTML = `
         <span class="sp-dot ${open ? "open" : "lock"}"></span>
-        <span class="sp-title">${item.title}</span>
+        <span class="sp-title">${item.spineLabel || item.title}</span>
         <span class="sp-call">${item.callNo}</span>
       `;
       btn.addEventListener("mouseenter", () => selectShelfBook(item.id, false));
@@ -268,7 +268,7 @@
     lecTitle.textContent = item.title;
     lecAuthor.textContent = item.author;
     lecDesc.textContent = item.summary;
-    lecOpenBtn.textContent = open ? `${item.cta} ↗` : "✦ Unlock 100,000+ Library";
+    lecOpenBtn.textContent = open ? "Read & Open Free ↗" : "✦ Unlock 100,000+ Library";
     lecSaveBtn.textContent = saved ? "★ Saved" : "★ Save";
     lecSaveBtn.classList.toggle("saved", saved);
 
@@ -288,7 +288,7 @@
     selectShelfBook(activeShelfId, false);
   });
 
-  // ===== CATALOG GRID + REAL LIVE PROJECT GUTENBERG (75,000+ BOOKS) API SEARCH =====
+  // ===== CATALOG GRID + DUAL LIVE API SEARCH (OPEN LIBRARY MILLIONS + PROJECT GUTENBERG 75,000+) =====
   function getFilteredItems() {
     const q = searchQuery.trim().toLowerCase();
     const savedSet = new Set(getSavedIds());
@@ -304,60 +304,118 @@
     });
 
     if (q && liveResults.length && activeCat !== "saved") {
-      curated = [...curated, ...liveResults];
+      const seen = new Set(curated.map((c) => c.title.toLowerCase().slice(0, 28)));
+      const deduped = liveResults.filter((r) => !seen.has(r.title.toLowerCase().slice(0, 28)));
+      curated = [...curated, ...deduped];
     }
     return curated;
   }
 
-  async function queryLiveGutenberg(q) {
-    if (IS_STATIC || q.trim().length < 2) {
+  let activeSearchToken = 0;
+  async function queryLiveBooks(q) {
+    const term = q.trim();
+    if (IS_STATIC || term.length < 2) {
       liveResults = [];
-      liveApiNote.textContent = "Type in search above to query 75,000+ live public books";
+      liveApiNote.textContent = "Search any book ever written via Open Library & Project Gutenberg live API";
       renderCatalog();
       return;
     }
+    const token = ++activeSearchToken;
     liveLoading = true;
-    liveApiNote.textContent = `Searching 75,000+ Project Gutenberg books for "${q.trim()}"...`;
+    liveApiNote.textContent = `Searching Open Library & Project Gutenberg for "${term}"...`;
+
+    const fetchOL = fetch(`https://openlibrary.org/search.json?q=${encodeURIComponent(term)}&limit=10&fields=key,title,author_name,first_publish_year,cover_i,edition_count`)
+      .then((r) => (r.ok ? r.json() : null))
+      .catch(() => null);
+    const fetchGut = fetch(`https://gutendex.com/books?search=${encodeURIComponent(term)}`)
+      .then((r) => (r.ok ? r.json() : null))
+      .catch(() => null);
+
     try {
-      const r = await fetch(`https://gutendex.com/books?search=${encodeURIComponent(q.trim())}`);
-      if (!r.ok) throw new Error("api");
-      const data = await r.json();
-      const books = (data.results || []).slice(0, 12);
-      liveResults = books.map((b) => {
-        const author = (b.authors && b.authors[0] ? b.authors[0].name : "Public Domain Author");
-        const readUrl = b.formats?.["text/html"] || b.formats?.["text/html; charset=utf-8"] || `https://www.gutenberg.org/ebooks/${b.id}`;
-        const cover = b.formats?.["image/jpeg"] || "";
-        return {
-          id: 100000 + b.id,
-          liveApi: true,
-          coverImg: cover,
-          callNo: `PG-${b.id}`,
-          institution: "GUTENBERG LIVE",
-          title: b.title,
-          author,
-          category: "classics",
-          tags: ["classics"],
-          kind: "Live Public Domain Book",
-          duration: `${(b.download_count || 0).toLocaleString()} downloads · Free HTML/EPUB`,
-          spineBg: "#1F2633",
-          spineAccent: "#E8C170",
-          summary: `Full public-domain book fetched live from Project Gutenberg's 75,000+ free library catalog. Subjects: ${(b.subjects || []).slice(0, 2).join(" · ") || "Classic Literature"}.`,
-          takeaways: [
-            "100% legal free public-domain edition ready to read directly in your browser.",
-            "Also downloadable for Kindle, Apple Books, and Kobo EPUB readers.",
-            "Discovered live from the 108,420+ integrated Midnight Library index."
-          ],
-          url: readUrl,
-          cta: "Read Full Book Free"
-        };
-      });
-      liveApiNote.textContent = `Found ${data.count?.toLocaleString() || liveResults.length} live books in Project Gutenberg`;
+      const [olData, gutData] = await Promise.all([fetchOL, fetchGut]);
+      if (token !== activeSearchToken) return;
+
+      const combined = [];
+      let totalFound = 0;
+
+      if (olData && Array.isArray(olData.docs)) {
+        totalFound += Number(olData.numFound || olData.docs.length);
+        olData.docs.slice(0, 8).forEach((d, idx) => {
+          const author = (d.author_name && d.author_name[0]) ? d.author_name[0] : "Cataloged Author";
+          const year = d.first_publish_year ? ` · ${d.first_publish_year}` : "";
+          const cover = d.cover_i ? `https://covers.openlibrary.org/b/id/${d.cover_i}-M.jpg` : "";
+          const olId = d.key ? `https://openlibrary.org${d.key}` : `https://openlibrary.org/search?q=${encodeURIComponent(d.title || term)}`;
+          combined.push({
+            id: 200000 + idx * 97 + (d.cover_i || idx),
+            liveApi: true,
+            coverImg: cover,
+            callNo: d.first_publish_year ? `OL-${d.first_publish_year}` : "OPENLIB",
+            institution: "OPEN LIBRARY",
+            title: d.title || term,
+            author: `${author}${year}`,
+            category: "popular",
+            tags: ["popular"],
+            kind: "Live Open Library Book",
+            duration: `${(d.edition_count || 1).toLocaleString()} editions · Free Lending / Catalog`,
+            spineBg: "#252031",
+            spineAccent: "#F2C97D",
+            summary: `Discovered live in the non-profit Open Library index (${(d.edition_count || 1).toLocaleString()} cataloged editions). Browse editions, previews, and free digital library borrowing.`,
+            takeaways: [
+              "Matched live from Open Library's global catalog of millions of modern & classic books.",
+              "Free non-profit digital lending and edition archive via Internet Archive.",
+              "Save directly to your 2027 Reading Shelf to track your New Year book list."
+            ],
+            url: olId,
+            cta: "Borrow & Read on Open Library"
+          });
+        });
+      }
+
+      if (gutData && Array.isArray(gutData.results)) {
+        totalFound += Number(gutData.count || gutData.results.length);
+        gutData.results.slice(0, 6).forEach((b) => {
+          const author = (b.authors && b.authors[0] ? b.authors[0].name : "Public Domain Author");
+          const readUrl = b.formats?.["text/html"] || b.formats?.["text/html; charset=utf-8"] || `https://www.gutenberg.org/ebooks/${b.id}`;
+          const cover = b.formats?.["image/jpeg"] || "";
+          combined.push({
+            id: 100000 + b.id,
+            liveApi: true,
+            coverImg: cover,
+            callNo: `PG-${b.id}`,
+            institution: "GUTENBERG LIVE",
+            title: b.title,
+            author,
+            category: "classics",
+            tags: ["classics"],
+            kind: "Live Public Domain Book",
+            duration: `${(b.download_count || 0).toLocaleString()} downloads · Free HTML/EPUB`,
+            spineBg: "#1F2633",
+            spineAccent: "#E8C170",
+            summary: `Full public-domain book fetched live from Project Gutenberg's 75,000+ free library catalog. Subjects: ${(b.subjects || []).slice(0, 2).join(" · ") || "Classic Literature"}.`,
+            takeaways: [
+              "100% legal free public-domain edition ready to read directly in your browser.",
+              "Also downloadable for Kindle, Apple Books, and Kobo EPUB readers.",
+              "Discovered live from the 108,420+ integrated Midnight Library index."
+            ],
+            url: readUrl,
+            cta: "Read Full Book Free"
+          });
+        });
+      }
+
+      liveResults = combined;
+      liveApiNote.textContent = combined.length
+        ? `Found ${totalFound.toLocaleString()} live matches across Open Library & Gutenberg`
+        : "Showing instant curated matches from the 2027 Vault";
     } catch {
+      if (token !== activeSearchToken) return;
       liveResults = [];
       liveApiNote.textContent = "Showing instant curated matches from the 2027 Vault";
     } finally {
-      liveLoading = false;
-      renderCatalog();
+      if (token === activeSearchToken) {
+        liveLoading = false;
+        renderCatalog();
+      }
     }
   }
 
@@ -368,7 +426,7 @@
 
     if (!list.length) {
       catalogGrid.innerHTML = `<div style="grid-column:1/-1;padding:38px;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:16px;">
-        ${activeCat === "saved" ? "Your 2027 Reading Shelf is empty. Tap ★ on any book or Ivy course to start your 2027 list." : "No matching titles yet. Try searching 'MIT', 'Harvard', 'Marcus Aurelius', or 'Dostoevsky'."}
+        ${activeCat === "saved" ? "Your 2027 Reading Shelf is empty. Tap ★ on any book or Ivy course to start your 2027 list." : "No matching titles yet. Try searching 'Harry Potter', 'Dune', 'Atomic Habits', 'MIT', or 'Dostoevsky'."}
       </div>`;
       return;
     }
@@ -381,7 +439,7 @@
       card.dataset.id = String(item.id);
 
       const miniInner = item.coverImg
-        ? `<img src="${item.coverImg}" alt="${item.title}" loading="lazy" />`
+        ? `<img src="${item.coverImg}" alt="${item.title}" loading="lazy" onerror="this.remove()" /><span class="mb-inst">${item.institution}</span><span class="mb-t">${item.title}</span><span class="mb-c">${item.callNo}</span>`
         : `<span class="mb-inst">${item.institution}</span><span class="mb-t">${item.title}</span><span class="mb-c">${item.callNo}</span>`;
 
       card.innerHTML = `
@@ -618,7 +676,7 @@
     }
     renderCatalog();
     if (searchDebounce) clearTimeout(searchDebounce);
-    searchDebounce = setTimeout(() => queryLiveGutenberg(searchQuery), 360);
+    searchDebounce = setTimeout(() => queryLiveBooks(searchQuery), 360);
   });
 
   surpriseBtn.addEventListener("click", () => {

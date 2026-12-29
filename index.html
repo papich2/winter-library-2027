@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600;1,700&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="styles.css?v=4" />
+<link rel="stylesheet" href="styles.css?v=6" />
 </head>
 <body>
   <canvas id="snowCanvas" aria-hidden="true"></canvas>
@@ -61,12 +61,12 @@
             <div class="hero-kicker">❄ NEW YEAR 2027 GIFT · 108,420+ FREE BOOKS &amp; IVY COURSES</div>
             <h1 class="hero-h1">Your 2027<br /><em>Midnight Library.</em></h1>
             <p class="hero-sub">
-              Every <b>MIT, Harvard, Stanford &amp; Yale</b> open course plus <b>100,000+ timeless books</b> gathered inside one cozy winter reading room. Zero subscriptions, legal open-access links, ready before midnight.
+              Every iconic bestseller (<b>Harry Potter, Lord of the Rings, Dune, Atomic Habits, 1984</b>) plus <b>MIT, Harvard, Stanford &amp; Yale</b> courses and <b>100,000+ books</b> inside one cozy winter reading room.
             </p>
 
             <div class="search-capsule">
               <span class="search-ico">⌕</span>
-              <input id="globalSearch" type="text" placeholder="Search 100,000+ books & Ivy courses (CS50, MIT AI, Dostoevsky, Stoics)..." autocomplete="off" />
+              <input id="globalSearch" type="text" placeholder="Search 100,000+ books & Ivy courses (Harry Potter, Dune, Atomic Habits, CS50, MIT AI)..." autocomplete="off" />
               <button class="surprise-btn" id="surpriseBtn" type="button">✨ Surprise Me</button>
             </div>
 
@@ -133,22 +133,22 @@
               <div class="book3d-wrap">
                 <div class="book3d" id="lecBook3d">
                   <div class="book3d-frame"></div>
-                  <div class="b3d-inst" id="lecBInst">HARVARD</div>
-                  <div class="b3d-title" id="lecBTitle">CS50x: Introduction to Computer Science</div>
-                  <div class="b3d-foot" id="lecBCall">CS50X · 2027</div>
+                  <div class="b3d-inst" id="lecBInst">BESTSELLER</div>
+                  <div class="b3d-title" id="lecBTitle">Harry Potter and the Philosopher's Stone</div>
+                  <div class="b3d-foot" id="lecBCall">HP-01 · 2027</div>
                 </div>
               </div>
 
               <div class="lec-info">
                 <div class="lec-meta">
-                  <span class="lec-inst" id="lecInst">HARVARD · FULL COURSE</span>
+                  <span class="lec-inst" id="lecInst">BESTSELLER · GLOBAL CLASSIC</span>
                   <span class="lec-badge open" id="lecBadge">● Unlocked</span>
                 </div>
-                <h3 class="lec-title" id="lecTitle">CS50x: Introduction to Computer Science</h3>
-                <div class="lec-author" id="lecAuthor">Prof. David J. Malan · Harvard University</div>
+                <h3 class="lec-title" id="lecTitle">Harry Potter and the Philosopher's Stone</h3>
+                <div class="lec-author" id="lecAuthor">J.K. Rowling · 1997 (120M+ Copies Sold)</div>
                 <p class="lec-desc" id="lecDesc"></p>
                 <div class="lec-actions">
-                  <button class="btn-gold" id="lecOpenBtn" type="button">Open Free Course ↗</button>
+                  <button class="btn-gold" id="lecOpenBtn" type="button">Borrow &amp; Read Free ↗</button>
                   <button class="btn-save" id="lecSaveBtn" type="button" title="Save to my 2027 shelf">★ Save</button>
                 </div>
               </div>
@@ -161,7 +161,7 @@
       <section class="vault-sec" id="vault">
         <div class="sec-head">
           <div>
-            <div class="sec-eyebrow">OPEN-ACCESS ARCHIVE · IVY LEAGUE + 75,000+ PROJECT GUTENBERG LIVE API</div>
+            <div class="sec-eyebrow">OPEN-ACCESS ARCHIVE · BESTSELLERS + IVY LEAGUE + OPEN LIBRARY &amp; GUTENBERG LIVE API</div>
             <h2 class="sec-h2">The <em>100,000+</em> Winter Vault</h2>
           </div>
           <div class="sec-status" id="vaultStatus"><b>03</b> flagship titles open now · unlock all 108,420+ with your 2027 Pass</div>
@@ -169,7 +169,8 @@
 
         <div class="filter-bar">
           <div class="filter-pills" id="filterPills">
-            <button class="fpill active" data-cat="all" type="button">All 60+ Curated</button>
+            <button class="fpill active" data-cat="all" type="button">All 90 Curated</button>
+            <button class="fpill" data-cat="popular" type="button">★ Most Popular Ever</button>
             <button class="fpill" data-cat="ivy" type="button">MIT · Harvard · Stanford</button>
             <button class="fpill" data-cat="ai" type="button">AI &amp; 2027 Coding</button>
             <button class="fpill" data-cat="philosophy" type="button">Philosophy &amp; Mind</button>
@@ -177,7 +178,7 @@
             <button class="fpill" data-cat="classics" type="button">Classic Literature</button>
             <button class="fpill" data-cat="saved" type="button">★ My 2027 Shelf</button>
           </div>
-          <div class="live-api-note" id="liveApiNote">Type in search above to query 75,000+ live public books</div>
+          <div class="live-api-note" id="liveApiNote">Search any book ever written via Open Library &amp; Project Gutenberg live API</div>
         </div>
 
         <div class="catalog-grid" id="catalogGrid"></div>
@@ -258,7 +259,7 @@
         </div>
 
         <h3 class="pm-title" id="pmTitle">Unlock all 108,420+ books &amp; Ivy courses</h3>
-        <p class="pm-sub">Instant browser library pass. No account, no email, full access to all 60+ MIT/Harvard/Stanford courses + live 100,000+ book search.</p>
+        <p class="pm-sub">Instant browser library pass. No account, no email, full access to Harry Potter, Dune, Atomic Habits, MIT/Harvard/Stanford courses + live 100,000+ book search.</p>
 
         <div class="pm-tiles">
           <div class="pm-tile" id="pmTile1">
@@ -311,15 +312,15 @@
             <span style="color:var(--pine);">✓ 2027 Library Pass Issued</span>
             <span style="font-family:var(--mono);font-size:11px;color:var(--gold-hi);">108,420+ OPEN</span>
           </div>
-          <p class="pm-hint" style="margin-top:8px;">Happy New Year 2027. Every MIT, Harvard, Stanford &amp; Yale course plus live 100,000+ book search is now unlocked.</p>
+          <p class="pm-hint" style="margin-top:8px;">Happy New Year 2027. Every iconic bestseller, MIT, Harvard &amp; Stanford course plus live 100,000+ book search is now unlocked.</p>
           <button class="pm-cta" id="pmEnterBtn" type="button" style="margin-top:14px;">Enter 2027 Library ↓</button>
         </div>
       </div>
     </div>
   </div>
 
-  <script src="catalog.js?v=4"></script>
-  <script src="winter_audio.js?v=4"></script>
-  <script src="app.js?v=4"></script>
+  <script src="catalog.js?v=6"></script>
+  <script src="winter_audio.js?v=6"></script>
+  <script src="app.js?v=6"></script>
 </body>
 </html>
