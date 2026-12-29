@@ -512,11 +512,12 @@
     document.body.style.overflow = "hidden";
   }
   function closePassModal() {
+    if (!isUnlocked()) return;
     passModal.classList.add("hidden");
     document.body.style.overflow = "";
   }
-  pmCloseBtn.addEventListener("click", closePassModal);
-  passModal.addEventListener("click", (e) => { if (e.target === passModal) closePassModal(); });
+  if (pmCloseBtn) pmCloseBtn.addEventListener("click", closePassModal);
+  passModal.addEventListener("click", (e) => { if (e.target === passModal && isUnlocked()) closePassModal(); });
 
   navPassBtn.addEventListener("click", () => {
     if (isUnlocked()) document.getElementById("vault").scrollIntoView({ behavior: "smooth" });
@@ -661,8 +662,8 @@
     if (e.target.tagName === "INPUT") return;
     if (e.key === "Escape") { closeFolioModal(); closePassModal(); }
     if (e.shiftKey && (e.key === "U" || e.key === "u")) {
-      if (isUnlocked()) { localStorage.removeItem(CFG.passKey); sessionStorage.removeItem(CFG.stepKey); }
-      else setUnlocked();
+      if (isUnlocked()) { localStorage.removeItem(CFG.passKey); sessionStorage.removeItem(CFG.stepKey); openPassModal(); }
+      else { setUnlocked(); closePassModal(); }
       syncAll();
     }
   });
@@ -671,4 +672,6 @@
 
   renderTracks();
   syncAll();
+  if (isUnlocked()) closePassModal();
+  else openPassModal();
 })();
