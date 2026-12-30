@@ -96,6 +96,7 @@
   const pmCloseBtn = document.getElementById("pmCloseBtn");
   const pmTitle = document.getElementById("pmTitle");
   const pmOpenPost = document.getElementById("pmOpenPost");
+  const pmOpenPostInline = document.getElementById("pmOpenPostInline");
   const pmUrlInput = document.getElementById("pmUrlInput");
   const pmPasteBtn = document.getElementById("pmPasteBtn");
   const pmErr = document.getElementById("pmErr");
@@ -115,6 +116,7 @@
   const pmVerifyTxt = document.getElementById("pmVerifyTxt");
 
   if (pmOpenPost) pmOpenPost.href = CFG.postUrl;
+  if (pmOpenPostInline) pmOpenPostInline.href = CFG.postUrl;
   pmFollowBtn.href = CFG.followUrl;
 
   // ===== 60FPS COZY SNOWFALL & GOLDEN FAIRY-LIGHT CANVAS =====
@@ -611,11 +613,18 @@
     const s = (raw || "").trim();
     if (!s) return { ok: false, msg: "Paste the @crlaze post link first to continue." };
     const isShort = /^(?:https?:\/\/)?t\.co\/[A-Za-z0-9]+/i.test(s);
-    const isStatus = /^(?:https?:\/\/)?(?:www\.|mobile\.)?(?:x\.com|twitter\.com)\/crlaze\/status\/\d+/i.test(s);
     if (isShort) return { ok: true };
-    if (isStatus && /[?&]s=\d+/i.test(s)) return { ok: true };
-    if (isStatus) return { ok: false, msg: "Use Share → Copy link on X so the link includes ?s=20 (not the browser URL)." };
-    return { ok: false, msg: "Paste @crlaze's X share link (x.com/crlaze/status/...?s=20)." };
+    const m = s.match(/^(?:https?:\/\/)?(?:www\.|mobile\.)?(?:x\.com|twitter\.com)\/(?:crlaze|i)\/status\/(\d+)/i);
+    if (!m) {
+      return { ok: false, msg: "Open the @crlaze post above, tap Share → Copy link, and paste it here." };
+    }
+    if (CFG.postId && m[1] !== CFG.postId) {
+      return { ok: false, msg: "Wrong post link. Tap 'Open post ↗' above, then Share → Copy link on that post." };
+    }
+    if (!/[?&]s=\d+/i.test(s)) {
+      return { ok: false, msg: "Use Share → Copy link on X so the link includes ?s=20 (not the browser URL)." };
+    }
+    return { ok: true };
   }
 
   pmContinueBtn.addEventListener("click", () => {
